@@ -153,3 +153,29 @@ details > summary::-webkit-details-marker {
     animation: none;
   }
 }
+
+/* Journal article body (HTML generated from Markdown by scripts/build_blog.mjs) */
+.prose-blog { color: #334155; font-size: 1.125rem; line-height: 1.8; }
+.prose-blog > * + * { margin-top: 1.25em; }
+.prose-blog h2, .prose-blog h3 { font-family: var(--font-bricolage), sans-serif; color: #1e1b4b; font-weight: 800; line-height: 1.25; scroll-margin-top: 6rem; }
+.prose-blog h2 { font-size: 1.75rem; margin-top: 2.2em; }
+.prose-blog h3 { font-size: 1.3rem; margin-top: 1.8em; }
+.prose-blog h2 a, .prose-blog h3 a { color: inherit; text-decoration: none; }
+.prose-blog a { color: #6d28d9; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.prose-blog strong { color: #1e1b4b; }
+.prose-blog ul, .prose-blog ol { padding-left: 1.4em; }
+.prose-blog ul { list-style: disc; }
+.prose-blog ol { list-style: decimal; }
+.prose-blog li + li { margin-top: 0.4em; }
+.prose-blog li::marker { color: #ec4899; }
+.prose-blog blockquote { border-left: 4px solid #ec4899; background: #fdf2f8; padding: 0.8em 1.2em; border-radius: 0 1rem 1rem 0; font-style: italic; color: #1e1b4b; }
+.prose-blog code { background: #f1f5f9; border-radius: 0.4rem; padding: 0.1em 0.4em; font-size: 0.9em; color: #be185d; }
+.prose-blog pre { background: #0f172a; color: #e2e8f0; border-radius: 1rem; padding: 1.1em 1.3em; overflow-x: auto; font-size: 0.9rem; line-height: 1.6; }
+.prose-blog pre code { background: none; color: inherit; padding: 0; }
+.prose-blog table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid #e2e8f0; border-radius: 1rem; overflow: hidden; font-size: 1rem; }
+.prose-blog th { background: #1e1b4b; color: #fff; text-align: left; padding: 0.7em 1em; }
+.prose-blog td { padding: 0.7em 1em; border-top: 1px solid #e2e8f0; }
+.prose-blog tr:nth-child(even) td { background: #f8fafc; }
+.prose-blog figure img { border-radius: 1rem; width: 100%; }
+.prose-blog figcaption { text-align: center; font-size: 0.9rem; color: #64748b; margin-top: 0.5em; }
+.prose-blog hr { border: none; height: 3px; background: linear-gradient(90deg, #7c3aed, #ec4899, #f59e0b); border-radius: 2px; }

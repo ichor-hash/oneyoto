@@ -3,10 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/build_blog.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/build_blog.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "blog": "node scripts/build_blog.mjs",
     "corpus": "node scripts/build_corpus.mjs",
     "graphify": "cd content/corpus && graphify update . && cd ../.. && node scripts/build_graph_index.mjs",
     "pdfs": "python3 scripts/build_pdfs.py",
@@ -31,6 +34,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "marked": "^18.4.2",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   },

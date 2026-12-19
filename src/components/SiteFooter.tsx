@@ -38,6 +38,7 @@ export default function SiteFooter() {
               ["Ask the AI Mentor", "/assistant"],
               ["Graphify Token Lab", "/token-lab"],
               ["Consulting & corporate training", "/consulting"],
+              ["The Agentic AI Journal", "/blog"],
               ["About Srinivasan", "/about"],
             ].map(([l, h]) => (
               <li key={h}>

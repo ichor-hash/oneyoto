@@ -12,6 +12,7 @@ const NAV = [
   ["AI Mentor", "/assistant"],
   ["Token Lab", "/token-lab"],
   ["Consulting", "/consulting"],
+  ["Journal", "/blog"],
   ["About", "/about"],
 ];
 
