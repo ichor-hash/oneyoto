@@ -18,7 +18,7 @@ Optional environment variables (`.env.local`):
 |---|---|
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for SEO, sitemap and JSON-LD (default `https://www.oneyoto.in`) |
 | `ADMIN_TOKEN` | Enables `GET /api/leads` with header `x-admin-token: <token>` (JSON export of leads) |
-| `LEAD_WEBHOOK_URL` | Every lead is also POSTed here (n8n, Zapier or Google Apps Script → Sheets). **Required on Vercel/serverless**, where the disk is read-only |
+| `LEAD_WEBHOOK_URL` | Every lead and WhatsApp click is also POSTed here, and the referral count is read from it (`GET ?code=`). Use the Google Apps Script in `scripts/google-apps-script.gs` deployed as a web app on the leads sheet. **Required on Vercel/serverless**, where the disk is read-only |
 
 Leads are appended to `data/leads.jsonl` when the disk is writable (git-ignored).
 
