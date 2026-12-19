@@ -22,6 +22,8 @@ export const metadata: Metadata = {
   keywords: profile.keywords,
   authors: [{ name: profile.name, url: profile.linkedin }],
   creator: profile.name,
+  // Google Search Console ownership check for https://oneyoto.vercel.app
+  verification: { google: "4lgrMUDSKkFokUD7byk_pyaq8ixgYoFfHZJXqwMRkS4" },
   openGraph: {
     type: "website",
     siteName: "One Yoto",
