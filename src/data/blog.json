@@ -1,6 +1,47 @@
 {
  "posts": [
   {
+   "slug": "human-in-the-loop-agentic-ai-daily-journal",
+   "title": "Human-in-the-Loop Agentic AI: How My Journal Gets Written",
+   "description": "I built an AI agent that drafts this journal from my notes and git log, and publishes only when I say yes. The design, the bug, and how to build your own.",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tags": [
+    "agentic ai",
+    "human in the loop",
+    "ai agents",
+    "claude",
+    "build in public"
+   ],
+   "course": "agentic-ai-developer-60hr",
+   "cover": null,
+   "minutes": 3,
+   "words": 681,
+   "toc": [
+    {
+     "id": "the-design-a-human-in-the-loop-agentic-ai-workflow",
+     "text": "The design: a human-in-the-loop agentic AI workflow",
+     "depth": 2
+    },
+    {
+     "id": "what-broke",
+     "text": "What broke",
+     "depth": 2
+    },
+    {
+     "id": "why-the-human-stays-in-the-loop",
+     "text": "Why the human stays in the loop",
+     "depth": 2
+    },
+    {
+     "id": "try-it-yourself",
+     "text": "Try it yourself",
+     "depth": 2
+    }
+   ],
+   "html": "<p>This journal is written by an AI agent, and nothing goes live until I say yes. I set that up today, and this second entry is the agent&#39;s first real run.</p>\n<p>When I asked for it, my Second Brain notes had nothing logged for today. The git history of this website had ten commits. That is where the agent found the story, which is the first lesson: an agent is only as good as the places you let it look.</p>\n<h2 id=\"the-design-a-human-in-the-loop-agentic-ai-workflow\"><a href=\"#the-design-a-human-in-the-loop-agentic-ai-workflow\">The design: a human-in-the-loop agentic AI workflow</a></h2>\n<p>I teach agentic AI as four parts: inputs, tools, guardrails and a human checkpoint. This workflow is small enough to see all four at once.</p>\n<ul>\n<li><strong>Inputs.</strong> The agent reads today&#39;s entries from my Second Brain (a folder of Markdown notes), my social posting log, the git log of my projects since midnight, and my calendar titles. If all of that is thin, it asks me for two lines.</li>\n<li><strong>Tools.</strong> Three ordinary command-line tools: <code>git</code> to fetch and publish, <code>node</code> to check the post, and <code>curl</code> to confirm the page is live.</li>\n<li><strong>Guardrails.</strong> Written rules it must follow: never invent a number or a client, never name a student or a private person, keep to the clients already listed on the site, no secrets.</li>\n<li><strong>The human checkpoint.</strong> It shows me the full draft and waits. Without a clear &quot;publish&quot;, the draft stays on my laptop.</li>\n</ul>\n<p>Publishing is boring on purpose. Each entry is one Markdown file. A build script checks it, and fails the build on a missing title, a bad date, an unknown course or a duplicate address, so a broken post never reaches the site. The push goes to GitHub, and Vercel deploys it in about a minute. The banner and the share image, with my photo, the One Yoto logo and an AI-network background, are generated from the post&#39;s address, so nobody designs images.</p>\n<h2 id=\"what-broke\"><a href=\"#what-broke\">What broke</a></h2>\n<p>The share image failed on the first try with this error:</p>\n<blockquote>\n<p>Expected <code>&lt;div&gt;</code> to have explicit &quot;display: flex&quot; … if it has more than one child node.</p>\n</blockquote>\n<p>The line <code>Day {n} · {date}</code> looked like one piece of text to me. To the image renderer it was three separate pieces, and a box with several children must declare a layout. Joining them into a single string fixed it.</p>\n<p>The second problem was design, not code. The first version of the agent published from my project folder. I plan to delete that folder once the site is stable, which would have broken the agent silently. Now it keeps its own small copy of the site, fetched from GitHub before every run and re-created if it disappears.</p>\n<p>The lesson for anyone building agents: give the agent its own workspace, and a source of truth it can always reach.</p>\n<h2 id=\"why-the-human-stays-in-the-loop\"><a href=\"#why-the-human-stays-in-the-loop\">Why the human stays in the loop</a></h2>\n<p>I could let it publish on its own. I won&#39;t, for two reasons. A public journal carries my name, and at one post a day, a model that is right 95 times out of 100 would still publish about 18 wrong posts a year. And reviewing a draft takes a few minutes, far less than writing one from scratch. The approval step costs little and protects the part that matters, which is trust.</p>\n<p>That is the same trade-off I ask teams to make in the <a href=\"/courses/agentic-ai-developer-60hr\">Agentic AI Developer programme</a>: automate the work, keep a person on the decision.</p>\n<h2 id=\"try-it-yourself\"><a href=\"#try-it-yourself\">Try it yourself</a></h2>\n<p>Pick one thing you write every week: a status update, a lesson summary, a client note. In under an hour:</p>\n<ol>\n<li>List the inputs a person would read to write it, and where each one lives.</li>\n<li>Write five guardrails as plain sentences, starting with &quot;Never&quot;.</li>\n<li>Ask an AI assistant to draft this week&#39;s version from those inputs and rules only.</li>\n<li>Mark every sentence you had to change. Each one points to a missing input or a missing rule.</li>\n</ol>\n<p>Do that for three weeks and you will have designed your first agent, before writing any agent code.</p>\n"
+  },
+  {
    "slug": "rebuilding-one-yoto-cutting-ai-tokens-95-percent",
    "title": "Day 1: Rebuilding One Yoto and Cutting AI Tokens by 95%",
    "description": "What I built today: a LangGraph AI mentor on Groq, a Graphify knowledge graph that cut prompt tokens 20x, and a lead funnel that hit two problems before it worked.",
