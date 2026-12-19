@@ -25,7 +25,7 @@ export const referralCode = (email: string) =>
 export async function readLeads(): Promise<Lead[]> {
   if (storeEnabled()) {
     try {
-      return (await storeList("oy:leads")).map((l) => JSON.parse(l) as Lead);
+      return (await storeList("leads")).map((l) => JSON.parse(l) as Lead);
     } catch {
       return [];
     }
@@ -42,7 +42,7 @@ export type FunnelEvent = { type: string; topic: string; source: string; page: s
 
 export async function readEvents(): Promise<FunnelEvent[]> {
   try {
-    if (storeEnabled()) return (await storeList("oy:events")).map((l) => JSON.parse(l) as FunnelEvent);
+    if (storeEnabled()) return (await storeList("events")).map((l) => JSON.parse(l) as FunnelEvent);
     const raw = await fs.readFile(path.join(process.cwd(), "data", "events.jsonl"), "utf8");
     return raw.split("\n").filter(Boolean).map((l) => JSON.parse(l) as FunnelEvent).reverse();
   } catch {
