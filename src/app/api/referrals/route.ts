@@ -4,7 +4,7 @@ import { storeEnabled, storeReferralCount } from "@/lib/store";
 const GOAL = 3;
 
 // Referral loop: how many people joined using this code. Returns a count only (no personal data).
-// Source, in order: Upstash Redis, then the Google Sheet webhook (LEAD_WEBHOOK_URL ?code=),
+// Source, in order: Upstash Redis, then an optional webhook (LEAD_WEBHOOK_URL ?code=),
 // then the local leads file (dev).
 export async function GET(req: Request) {
   const code = new URL(req.url).searchParams.get("code") ?? "";

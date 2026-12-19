@@ -11,7 +11,7 @@ export function GET() {
   <title>${esc(p.title)}</title>
   <link>${SITE_URL}/blog/${p.slug}</link>
   <guid isPermaLink="true">${SITE_URL}/blog/${p.slug}</guid>
-  <pubDate>${new Date(`${p.date}T09:00:00+05:30`).toUTCString()}</pubDate>
+  <pubDate>${new Date(`${p.date}T${p.time}:00+05:30`).toUTCString()}</pubDate>
   <description>${esc(p.description)}</description>
 ${p.tags.map((t) => `  <category>${esc(t)}</category>`).join("\n")}
 </item>`,

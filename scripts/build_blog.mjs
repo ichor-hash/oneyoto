@@ -5,6 +5,7 @@
 // title: "Under 65 characters, with the main keyword"
 // description: "140 to 160 characters. Shown in Google results."
 // date: 2026-12-19
+// time: "20:30"                          # optional, IST, orders posts on the same day (default 09:00)
 // tags: [agentic ai, langgraph, training]
 // course: agentic-ai-developer-60hr      # optional: course slug for the CTA box
 // cover: /images/srinivasan-srm-stage.jpg # optional: image under public/
@@ -64,6 +65,7 @@ for (const file of files) {
   if (data.draft === true) continue;
   for (const k of ["title", "description", "date"]) if (!data[k]) fail(file, `missing "${k}"`);
   if (data.date && !/^\d{4}-\d{2}-\d{2}$/.test(data.date)) fail(file, `date must be YYYY-MM-DD, got "${data.date}"`);
+  if (data.time && !/^([01]\d|2[0-3]):[0-5]\d$/.test(data.time)) fail(file, `time must be HH:MM (24h IST), got "${data.time}"`);
   if (data.course && !courseSlugs.has(data.course)) fail(file, `unknown course "${data.course}"`);
   if (data.cover && !fs.existsSync(path.join(ROOT, "public", data.cover))) fail(file, `cover image not found: public${data.cover}`);
   if (data.title && data.title.length > 70) console.warn(`  ! ${file}: title is ${data.title.length} chars (Google shows about 60)`);
@@ -102,6 +104,7 @@ for (const file of files) {
     title: data.title,
     description: data.description,
     date: data.date,
+    time: data.time || "09:00",
     tags: Array.isArray(data.tags) ? data.tags : data.tags ? [data.tags] : [],
     course: data.course || null,
     cover: data.cover || null,
@@ -121,6 +124,6 @@ if (!posts.length) {
   process.exit(1);
 }
 
-posts.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+posts.sort((a, b) => b.date.localeCompare(a.date) || b.time.localeCompare(a.time) || a.slug.localeCompare(b.slug));
 fs.writeFileSync(OUT, JSON.stringify({ posts }, null, 1));
 console.log(`Blog: ${posts.length} post(s) → src/data/blog.json (latest: ${posts[0].date} ${posts[0].slug})`);

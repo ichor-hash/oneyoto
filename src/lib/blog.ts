@@ -5,6 +5,7 @@ export type Post = {
   title: string;
   description: string;
   date: string;
+  time: string;
   tags: string[];
   course: string | null;
   cover: string | null;

@@ -192,13 +192,13 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <div className="grid gap-4 sm:grid-cols-2">
             {older && (
               <Link href={`/blog/${older.slug}`} className="card p-5">
-                <p className="text-xs font-bold text-slate-500">← Previous day</p>
+                <p className="text-xs font-bold text-slate-500">← Previous entry</p>
                 <p className="mt-1 font-bold text-ink">{older.title}</p>
               </Link>
             )}
             {newer && (
               <Link href={`/blog/${newer.slug}`} className="card p-5 text-right sm:col-start-2">
-                <p className="text-xs font-bold text-slate-500">Next day →</p>
+                <p className="text-xs font-bold text-slate-500">Next entry →</p>
                 <p className="mt-1 font-bold text-ink">{newer.title}</p>
               </Link>
             )}

@@ -5,6 +5,7 @@
    "title": "Day 1: Rebuilding One Yoto and Cutting AI Tokens by 95%",
    "description": "What I built today: a LangGraph AI mentor on Groq, a Graphify knowledge graph that cut prompt tokens 20x, and a lead funnel that hit two problems before it worked.",
    "date": "2026-12-19",
+   "time": "09:00",
    "tags": [
     "agentic ai",
     "langgraph",
