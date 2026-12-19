@@ -46,3 +46,4 @@ next-env.d.ts
 content/codegraph/
 content/corpus/graphify-out/cache/
 content/corpus/graphify-out/.graphify_*
+/data/events.jsonl

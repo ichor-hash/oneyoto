@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Mail } from "lucide-react";
 import Linkedin from "./LinkedinIcon";
+import WhatsAppButton from "./WhatsAppButton";
 import { profile, mailto } from "@/lib/site";
 
 export default function TrainerCard({ accent = ["#7C3AED", "#EC4899"], context = "this program" }: { accent?: string[]; context?: string }) {
@@ -24,6 +25,7 @@ export default function TrainerCard({ accent = ["#7C3AED", "#EC4899"], context =
             <a href={mailto(`Enquiry about ${context}`)} className="btn btn-primary !py-2.5 text-sm">
               <Mail size={16} /> {profile.email}
             </a>
+            <WhatsAppButton source="trainer-card" topic="course" course={context === "your AI journey" ? undefined : context} label="WhatsApp me" className="btn !py-2.5 text-sm text-white" />
             <a href={profile.linkedin} target="_blank" rel="noopener" className="btn !py-2.5 text-sm text-white" style={{ background: "#0A66C2" }}>
               <Linkedin size={16} /> Connect on LinkedIn
             </a>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Bot, Gauge, Repeat, Sparkles } from "lucide-react";
 import DownloadButton from "@/components/DownloadButton";
 import TrainerCard from "@/components/TrainerCard";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { careers, courses, FLAGSHIP, grad, profile } from "@/lib/site";
 import bench from "@/data/benchmark.json";
 
@@ -344,6 +345,22 @@ export default function Home() {
                 <p className="text-xs font-bold">{bench.assistant.factCoverageGraphify}% of answer facts still retrieved</p>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* WHATSAPP ENQUIRY BAND */}
+      <section className="mx-auto max-w-7xl px-4 pb-16">
+        <div className="flex flex-col items-center gap-6 rounded-[2rem] bg-gradient-to-r from-[#075E54] via-[#128C7E] to-[#25D366] p-8 text-white md:flex-row md:p-10">
+          <Image src={profile.photos.headshot} alt={profile.name} width={120} height={120} className="rounded-full border-4 border-white/70" />
+          <div className="flex-1 text-center md:text-left">
+            <p className="text-xs font-bold uppercase tracking-widest opacity-90">Talk to me directly · {profile.whatsappDisplay}</p>
+            <h2 className="mt-1 font-display text-3xl font-extrabold md:text-4xl">Confused about which AI path to take? WhatsApp me.</h2>
+            <p className="mt-2 opacity-95">Batch dates, fees, corporate training, college FDPs, or just &ldquo;where do I start?&rdquo;. Send a message and get a real answer from Srinivasan.</p>
+          </div>
+          <div className="flex flex-col gap-2">
+            <WhatsAppButton source="home-band" topic="career" label="AI career guidance" bg="#ffffff" className="btn justify-center text-[#075E54]" />
+            <WhatsAppButton source="home-band" topic="corporate" label="Train my team" bg="transparent" className="btn justify-center border-2 border-white text-white" />
           </div>
         </div>
       </section>

@@ -4,7 +4,7 @@
 Programs run as corporate batches (on-site or virtual), campus FDPs and student bootcamps, open weekend cohorts and 1:1 mentoring. Language: English, with Tamil support where useful.
 
 ## FAQ: Fees and Enrollment
-Fees depend on format, batch size and customisation. Email srinivasan@oneyoto.in or message on LinkedIn for a proposal. Individuals can start with the free AI Career Clarity Call.
+Fees depend on format, batch size and customisation. WhatsApp +91 73388 30170 or email srinivasan@oneyoto.in for batch dates and a proposal. Individuals can start with the free AI Career Clarity Call.
 
 ## FAQ: Certificates
 Every program ends with a defended capstone and a One Yoto certificate. Certification needs a working capstone, not just attendance.

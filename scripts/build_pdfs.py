@@ -91,7 +91,7 @@ def footer(c, doc, colors):
     gradient(c, 0, 0, W, 9 * mm, colors[0], colors[1])
     c.setFillColor(white)
     c.setFont("Bold", 8)
-    c.drawString(12 * mm, 3.4 * mm, f"One Yoto  ·  {profile['email']}  ·  linkedin.com/in/writersrinivasan")
+    c.drawString(12 * mm, 3.4 * mm, f"One Yoto  ·  WhatsApp {profile['whatsappDisplay']}  ·  {profile['email']}  ·  linkedin.com/in/writersrinivasan")
     c.drawRightString(W - 12 * mm, 3.4 * mm, f"Page {doc.page}")
     gradient(c, 0, H - 4 * mm, W, 4 * mm, colors[0], colors[1])
     c.drawImage(ImageReader(str(IMG / "oneyoto-logo.png")), W - 34 * mm, H - 17 * mm, 22 * mm, 11 * mm,
@@ -213,7 +213,7 @@ def cover(c, course):
         c.drawString(66 * mm, cy + (25 - i * 6) * mm, t)
     c.setFillColor(RED)
     c.setFont("Bold", 9.5)
-    c.drawString(66 * mm, cy + 6 * mm, f"{profile['email']}  ·  linkedin.com/in/writersrinivasan")
+    c.drawString(66 * mm, cy + 6 * mm, f"WhatsApp {profile['whatsappDisplay']}  ·  {profile['email']}")
     c.setFillColor(white)
     c.setFont("Bold", 8.5)
     c.drawCentredString(W / 2, 10 * mm, "www.oneyoto.in  ·  Don't learn AI. Reverse-engineer it.")
@@ -312,7 +312,7 @@ def trainer_and_cta(story, c1, c2):
     cta = Table([[Paragraph(
         "<font size=15><b>Ready to reverse-engineer your AI career?</b></font><br/><br/>"
         "Book a free 30-minute AI Career Clarity Call, or bring this program to your team or campus.<br/><br/>"
-        f"<b>Email:</b> {profile['email']}<br/><b>LinkedIn:</b> linkedin.com/in/writersrinivasan<br/>"
+        f"<b>WhatsApp:</b> {profile['whatsappDisplay']}  (wa.me/{profile['whatsapp']})<br/><b>Email:</b> {profile['email']}<br/><b>LinkedIn:</b> linkedin.com/in/writersrinivasan<br/>"
         "<b>Web:</b> www.oneyoto.in<br/><br/><i>Corporate batches · Campus FDPs · Open cohorts · 1:1 mentoring</i>",
         ParagraphStyle("cta", fontName="Body", fontSize=10, leading=14, textColor=white))]], colWidths=[W - 28 * mm])
     cta.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), HexColor(c1)), ("LEFTPADDING", (0, 0), (-1, -1), 14),

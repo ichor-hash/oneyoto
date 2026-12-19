@@ -5,6 +5,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import LeadProvider from "@/components/LeadProvider";
 import Engagement from "@/components/Engagement";
+import WhatsAppWidget from "@/components/WhatsAppWidget";
 import { SITE_URL, profile } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta" });
@@ -57,6 +58,14 @@ const jsonLd = {
       url: SITE_URL,
       logo: `${SITE_URL}/images/oneyoto-logo.png`,
       email: profile.email,
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        telephone: `+${profile.whatsapp}`,
+        email: profile.email,
+        availableLanguage: ["English", "Tamil"],
+        areaServed: "IN",
+      },
       founder: { "@id": `${SITE_URL}/#srinivasan` },
       sameAs: [profile.linkedin],
     },
@@ -73,6 +82,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <main>{children}</main>
           <SiteFooter />
           <Engagement />
+          <WhatsAppWidget />
         </LeadProvider>
       </body>
     </html>

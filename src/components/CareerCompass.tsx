@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, RotateCcw, Share2 } from "lucide-react";
 import DownloadButton from "./DownloadButton";
+import WhatsAppButton from "./WhatsAppButton";
 import careers from "@/data/careers.json";
 import courses from "@/data/courses.json";
 
@@ -74,6 +75,12 @@ export default function CareerCompass() {
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
                 <DownloadButton slug={course.slug} title={`${course.title} · ${course.hours}h TOC`} source={`compass-${top}`} label="Get my course TOC (PDF)" className="btn btn-primary" />
+                <WhatsAppButton
+                  source={`compass-${top}`}
+                  topic="career"
+                  text={`Hi Srinivasan, my AI Career Compass result is "${role}". I'd like to discuss the ${course.title} (${course.hours}h) program, batch dates and fees.`}
+                  label="Discuss on WhatsApp"
+                />
                 <Link href={`/courses/${course.slug}`} className="btn btn-ghost">
                   See the full TOC <ArrowRight size={16} />
                 </Link>

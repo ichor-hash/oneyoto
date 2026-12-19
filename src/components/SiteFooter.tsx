@@ -2,7 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { Mail } from "lucide-react";
 import Linkedin from "./LinkedinIcon";
-import { courses, profile } from "@/lib/site";
+import WhatsAppIcon from "./WhatsAppIcon";
+import { courses, profile, whatsappLink } from "@/lib/site";
 
 export default function SiteFooter() {
   return (
@@ -51,6 +52,9 @@ export default function SiteFooter() {
           <p className="mb-3 font-bold text-emerald-300">Talk to Srinivasan</p>
           <a href={`mailto:${profile.email}`} className="flex items-center gap-2 text-sm hover:text-yoto">
             <Mail size={16} /> {profile.email}
+          </a>
+          <a href={whatsappLink("Hi Srinivasan, I found you on the One Yoto website and have a question about AI courses.")} target="_blank" rel="noopener" className="mt-3 flex items-center gap-2 text-sm hover:text-[#25D366]">
+            <WhatsAppIcon size={16} /> WhatsApp {profile.whatsappDisplay}
           </a>
           <a href={profile.linkedin} target="_blank" rel="noopener" className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#0A66C2] px-4 py-2 text-sm font-bold">
             <Linkedin size={16} /> Connect on LinkedIn

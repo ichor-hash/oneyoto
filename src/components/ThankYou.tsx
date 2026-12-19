@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Copy, Gift, MessageCircle } from "lucide-react";
 import Linkedin from "./LinkedinIcon";
+import WhatsAppButton from "./WhatsAppButton";
 
 const CHALLENGE = [
   "Day 1 · Use a live chatbot, then list the 5 things it must be doing under the hood",
@@ -119,6 +120,7 @@ export default function ThankYou() {
                 <Link href="/assistant" className="btn btn-violet justify-center">
                   Ask the AI mentor about your plan
                 </Link>
+                <WhatsAppButton source="thank-you" topic="career" label="WhatsApp me to book a clarity call" className="btn justify-center text-white" />
                 <a href="mailto:srinivasan@oneyoto.in?subject=AI%20Career%20Clarity%20Call" className="btn btn-primary justify-center">
                   Book a free 30-min clarity call
                 </a>

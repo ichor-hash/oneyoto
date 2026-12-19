@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight, Mail } from "lucide-react";
 import Linkedin from "@/components/LinkedinIcon";
 import DownloadButton from "@/components/DownloadButton";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { mailto, profile } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -37,6 +38,7 @@ export default function Consulting() {
               <a id="book" href={mailto("Agentic AI Readiness Diagnostic — booking", "Company:\nTeam size:\nCurrent AI stack:\nWhat we want to achieve:\n")} className="btn btn-yellow scroll-mt-24">
                 Book a free 60-min diagnostic <ArrowRight size={18} />
               </a>
+              <WhatsAppButton source="consulting-hero" topic="corporate" label="WhatsApp for a proposal" />
               <a href={profile.linkedin} target="_blank" rel="noopener" className="btn bg-white text-ink">
                 <Linkedin /> Message on LinkedIn
               </a>
@@ -80,6 +82,7 @@ export default function Consulting() {
           <p className="font-display text-3xl font-extrabold text-ink">Trusted by teams at</p>
           <p className="mt-3 text-lg font-bold text-slate-600">{profile.clients.join(" · ")}</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <WhatsAppButton source="consulting-bottom" topic="consulting" label="WhatsApp Srinivasan" />
             <a href={mailto("Corporate AI training proposal")} className="btn btn-primary">
               <Mail size={18} /> Request a proposal
             </a>

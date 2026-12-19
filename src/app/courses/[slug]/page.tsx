@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Bomb, CheckCircle2, FlaskConical, PackageCheck, Search } from "lucide-react";
 import DownloadButton from "@/components/DownloadButton";
 import TrainerCard from "@/components/TrainerCard";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { SITE_URL, courseBySlug, courses, grad, mailto, profile } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -68,6 +69,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
             <DownloadButton slug={c.slug} title={`${c.title} · ${c.hours}h TOC`} source="course-hero" label="Download colourful TOC (PDF)" className="btn btn-yellow" />
+            <WhatsAppButton source="course-hero" topic="course" course={`${c.title} (${c.hours}h)`} label="WhatsApp: batch dates & fees" />
             <a href={mailto(`Enquiry: ${c.title} (${c.hours}h)`, `Hi Srinivasan,\n\nI'm interested in the ${c.title} program for: (myself / my team / my college).\n\n`)} className="btn btn-ghost">
               Enquire for my team / campus
             </a>

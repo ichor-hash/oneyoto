@@ -47,3 +47,5 @@ export const grad = (c: string[], deg = 120) => ({ backgroundImage: `linear-grad
 
 /** the 3 flagship programmes requested + "top role" programmes */
 export const FLAGSHIP = ["ai-ml-dl-mastery-40hr", "agentic-ai-developer-60hr", "forward-deployed-engineer-30hr"];
+
+export { WHATSAPP, WHATSAPP_DISPLAY, whatsappLink } from "./whatsapp";

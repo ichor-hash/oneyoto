@@ -101,7 +101,7 @@ for (const c of courses) {
   L.push("## Areas of Expertise", "", p.expertise.join(", "), "");
   L.push("## Consulting Services by One Yoto", "", ...p.consulting.map((c) => `- ${c.title}: ${c.text}`), "");
   L.push("## Published Books", "", ...p.books.map((b) => `- ${b}`), "");
-  L.push("## Contact and Booking", "", `- Email: ${p.email}`, `- LinkedIn: ${p.linkedin}`, `- Website: ${p.website}`,
+  L.push("## Contact and Booking", "", `- WhatsApp: ${p.whatsappDisplay} (https://wa.me/${p.whatsapp}) for batch dates, fees, corporate and college enquiries`, `- Email: ${p.email}`, `- LinkedIn: ${p.linkedin}`, `- Website: ${p.website}`,
     `- Based in ${p.location}. Delivers in ${p.languages.join(" and ")}, on-site across India and online worldwide.`,
     "- Free 30-minute AI Career Clarity Call for individuals; free 60-minute Agentic AI Readiness Diagnostic for companies.", "");
   files["profile.md"] = L.join("\n");
@@ -143,7 +143,7 @@ files["faq.md"] = `# Frequently Asked Questions
 Programs run as corporate batches (on-site or virtual), campus FDPs and student bootcamps, open weekend cohorts and 1:1 mentoring. Language: English, with Tamil support where useful.
 
 ## FAQ: Fees and Enrollment
-Fees depend on format, batch size and customisation. Email ${profile.email} or message on LinkedIn for a proposal. Individuals can start with the free AI Career Clarity Call.
+Fees depend on format, batch size and customisation. WhatsApp ${profile.whatsappDisplay} or email ${profile.email} for batch dates and a proposal. Individuals can start with the free AI Career Clarity Call.
 
 ## FAQ: Certificates
 Every program ends with a defended capstone and a One Yoto certificate. Certification needs a working capstone, not just attendance.

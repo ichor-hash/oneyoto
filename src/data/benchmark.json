@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:09:25.008Z",
+  "generatedAt": "2026-12-19T07:59:19.577Z",
   "tokenizer": "cl100k_base (js-tiktoken); Groq reports exact per-model counts live in the assistant",
   "pricing": {
     "usdPerMillionInput": 0.59,
@@ -14,15 +14,15 @@
     "indexEdges": 433,
     "anchorEdges": 286,
     "communities": 14,
-    "builtAt": "2026-12-19T07:08:50.177Z"
+    "builtAt": "2026-12-19T07:58:32.695Z"
   },
   "assistant": {
     "corpusFiles": 13,
-    "fullContextTokens": 21425,
+    "fullContextTokens": 21467,
     "questions": [
       {
         "question": "What is covered in the 40 hour AI ML DL course?",
-        "normalTokens": 21608,
+        "normalTokens": 21650,
         "graphifyTokens": 1128,
         "graphifyCliTokens": 2658,
         "savedPct": 94.8,
@@ -39,7 +39,7 @@
       },
       {
         "question": "Give me the module list of the Agentic AI Developer 60 hour program",
-        "normalTokens": 21610,
+        "normalTokens": 21652,
         "graphifyTokens": 1176,
         "graphifyCliTokens": 1673,
         "savedPct": 94.6,
@@ -56,7 +56,7 @@
       },
       {
         "question": "What does the Forward Deployed Engineer course teach about client discovery?",
-        "normalTokens": 21608,
+        "normalTokens": 21650,
         "graphifyTokens": 1189,
         "graphifyCliTokens": 1790,
         "savedPct": 94.5,
@@ -73,7 +73,7 @@
       },
       {
         "question": "Which AI job is at the top in India right now?",
-        "normalTokens": 21607,
+        "normalTokens": 21649,
         "graphifyTokens": 826,
         "graphifyCliTokens": 1398,
         "savedPct": 96.2,
@@ -90,7 +90,7 @@
       },
       {
         "question": "Who is Srinivasan Ramanujam and which companies has he trained?",
-        "normalTokens": 21612,
+        "normalTokens": 21654,
         "graphifyTokens": 923,
         "graphifyCliTokens": 1326,
         "savedPct": 95.7,
@@ -107,10 +107,10 @@
       },
       {
         "question": "How do I contact the trainer?",
-        "normalTokens": 21602,
-        "graphifyTokens": 1048,
-        "graphifyCliTokens": 790,
-        "savedPct": 95.1,
+        "normalTokens": 21644,
+        "graphifyTokens": 1081,
+        "graphifyCliTokens": 823,
+        "savedPct": 95,
         "factCoverageNormal": 1,
         "factCoverageGraphify": 1,
         "sections": [
@@ -124,7 +124,7 @@
       },
       {
         "question": "What is the reverse engineering teaching method?",
-        "normalTokens": 21603,
+        "normalTokens": 21645,
         "graphifyTokens": 1257,
         "graphifyCliTokens": 946,
         "savedPct": 94.2,
@@ -141,7 +141,7 @@
       },
       {
         "question": "Which course should a fresher take first?",
-        "normalTokens": 21604,
+        "normalTokens": 21646,
         "graphifyTokens": 1168,
         "graphifyCliTokens": 941,
         "savedPct": 94.6,
@@ -158,7 +158,7 @@
       },
       {
         "question": "Do you offer faculty development programs for colleges?",
-        "normalTokens": 21604,
+        "normalTokens": 21646,
         "graphifyTokens": 835,
         "graphifyCliTokens": 1558,
         "savedPct": 96.1,
@@ -175,7 +175,7 @@
       },
       {
         "question": "What consulting services does One Yoto provide?",
-        "normalTokens": 21604,
+        "normalTokens": 21646,
         "graphifyTokens": 1024,
         "graphifyCliTokens": 1171,
         "savedPct": 95.3,
@@ -192,7 +192,7 @@
       },
       {
         "question": "What capstone projects are in the FDE course?",
-        "normalTokens": 21606,
+        "normalTokens": 21648,
         "graphifyTokens": 731,
         "graphifyCliTokens": 776,
         "savedPct": 96.6,
@@ -209,7 +209,7 @@
       },
       {
         "question": "How does RAG appear across the courses?",
-        "normalTokens": 21604,
+        "normalTokens": 21646,
         "graphifyTokens": 1274,
         "graphifyCliTokens": 658,
         "savedPct": 94.1,
@@ -225,52 +225,52 @@
         ]
       }
     ],
-    "avgNormal": 21606,
-    "avgGraphify": 1048,
-    "avgGraphifyCli": 1307,
+    "avgNormal": 21648,
+    "avgGraphify": 1051,
+    "avgGraphifyCli": 1310,
     "reductionX": 20.6,
     "savedPct": 95.1,
     "factCoverageNormal": 100,
     "factCoverageGraphify": 100,
     "monthly10k": {
       "normal": {
-        "usd": 127.48,
-        "inr": 10835
+        "usd": 127.72,
+        "inr": 10856
       },
       "graphify": {
-        "usd": 6.18,
-        "inr": 526
+        "usd": 6.2,
+        "inr": 527
       }
     }
   },
   "codebase": {
-    "files": 35,
-    "graphNodes": 238,
-    "graphEdges": 330,
-    "fullReadTokens": 42850,
-    "graphReportTokens": 1279,
+    "files": 40,
+    "graphNodes": 268,
+    "graphEdges": 392,
+    "fullReadTokens": 47295,
+    "graphReportTokens": 1380,
     "questions": [
       {
         "question": "how does the chat route call the langgraph agent",
-        "normalTokens": 42850,
+        "normalTokens": 47295,
         "graphifyTokens": 143
       },
       {
         "question": "where are tokens counted",
-        "normalTokens": 42850,
+        "normalTokens": 47295,
         "graphifyTokens": 243
       },
       {
         "question": "how are leads and referral codes saved",
-        "normalTokens": 42850,
-        "graphifyTokens": 1191
+        "normalTokens": 47295,
+        "graphifyTokens": 1284
       },
       {
         "question": "how is the graph retriever scoring nodes",
-        "normalTokens": 42850,
+        "normalTokens": 47295,
         "graphifyTokens": 762
       }
     ],
-    "avgGraphify": 585
+    "avgGraphify": 608
   }
 }

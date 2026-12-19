@@ -77,6 +77,7 @@ Generative AI, Agentic AI, RAG Architecture, LangChain, LangGraph, CrewAI, OpenA
 
 ## Contact and Booking
 
+- WhatsApp: +91 73388 30170 (https://wa.me/917338830170) for batch dates, fees, corporate and college enquiries
 - Email: srinivasan@oneyoto.in
 - LinkedIn: https://www.linkedin.com/in/writersrinivasan
 - Website: https://www.oneyoto.in

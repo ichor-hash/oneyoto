@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import WhatsAppButton from "./WhatsAppButton";
 import { KeyRound, Send, Trash2, Zap, Network, FileText, GitCompare, Eye, EyeOff } from "lucide-react";
 
 type Mode = "normal" | "graphify" | "compare";
@@ -30,7 +31,7 @@ const SUGGESTIONS = [
 ];
 const PREFERRED = ["llama-3.3-70b-versatile", "meta-llama/llama-4-scout-17b-16e-instruct", "openai/gpt-oss-120b", "llama-3.1-8b-instant"];
 
-function RunCard({ run, dryRun }: { run: Run; dryRun: boolean }) {
+function RunCard({ run, dryRun, question }: { run: Run; dryRun: boolean; question: string }) {
   const g = run.mode === "graphify";
   return (
     <div className={`rounded-2xl border-2 p-4 ${g ? "border-emerald-300 bg-emerald-50/60" : "border-rose-200 bg-rose-50/60"}`}>
@@ -78,9 +79,18 @@ function RunCard({ run, dryRun }: { run: Run; dryRun: boolean }) {
         </ol>
       </details>
       {!run.error && (
-        <Link href={run.cta.href} className="btn btn-primary mt-3 !px-4 !py-2 text-sm">
-          {run.cta.label} →
-        </Link>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <Link href={run.cta.href} className="btn btn-primary !px-4 !py-2 text-sm">
+            {run.cta.label} →
+          </Link>
+          <WhatsAppButton
+            source={`assistant-${run.mode}`}
+            topic="career"
+            text={`Hi Srinivasan, I was chatting with your AI mentor on the One Yoto website and asked: "${question}". Can you guide me further?`}
+            label="Continue on WhatsApp"
+            className="btn !px-4 !py-2 text-sm text-white"
+          />
+        </div>
       )}
     </div>
   );
@@ -142,6 +152,11 @@ export default function Assistant() {
       setBusy(false);
     }
   }
+
+  const prevQuestion = (i: number) => {
+    const u = msgs[i - 1];
+    return u && u.role === "user" ? u.content : "";
+  };
 
   const totals = msgs.reduce(
     (a, m) => {
@@ -280,8 +295,8 @@ export default function Assistant() {
               </div>
             ) : (
               <div key={i} className={`grid gap-3 ${m.runs.normal && m.runs.graphify ? "xl:grid-cols-2" : ""}`}>
-                {m.runs.normal && <RunCard run={m.runs.normal} dryRun={m.dryRun} />}
-                {m.runs.graphify && <RunCard run={m.runs.graphify} dryRun={m.dryRun} />}
+                {m.runs.normal && <RunCard run={m.runs.normal} dryRun={m.dryRun} question={prevQuestion(i)} />}
+                {m.runs.graphify && <RunCard run={m.runs.graphify} dryRun={m.dryRun} question={prevQuestion(i)} />}
               </div>
             ),
           )}
