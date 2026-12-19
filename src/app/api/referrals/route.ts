@@ -1,28 +1,30 @@
 import { readLeads } from "@/lib/leads";
+import { storeEnabled, storeReferralCount } from "@/lib/store";
 
 const GOAL = 3;
 
 // Referral loop: how many people joined using this code. Returns a count only (no personal data).
-// With LEAD_WEBHOOK_URL set (Google Apps Script), the count comes from the Leads sheet, which
-// also works on Vercel where the local file is not kept. Otherwise it falls back to data/leads.jsonl.
+// Source, in order: Upstash Redis, then the Google Sheet webhook (LEAD_WEBHOOK_URL ?code=),
+// then the local leads file (dev).
 export async function GET(req: Request) {
   const code = new URL(req.url).searchParams.get("code") ?? "";
   if (!/^Y[0-9A-F]{7}$/.test(code)) return Response.json({ count: 0, goal: GOAL, unlocked: false });
 
   let count = 0;
-  const hook = process.env.LEAD_WEBHOOK_URL;
-  if (hook) {
+  if (storeEnabled()) {
+    count = await storeReferralCount(code).catch(() => 0);
+  } else if (process.env.LEAD_WEBHOOK_URL) {
     try {
-      const url = new URL(hook);
+      const url = new URL(process.env.LEAD_WEBHOOK_URL);
       url.searchParams.set("code", code);
       const r = await fetch(url, { cache: "no-store", signal: AbortSignal.timeout(6000) });
       const d = (await r.json()) as { count?: unknown };
       if (typeof d.count === "number") count = d.count;
     } catch {
-      /* sheet unreachable: fall back to local count */
+      /* sheet unreachable */
     }
   }
-  if (!count) {
+  if (!count && !storeEnabled()) {
     const leads = await readLeads();
     count = new Set(leads.filter((l) => l.ref === code).map((l) => l.email)).size;
   }

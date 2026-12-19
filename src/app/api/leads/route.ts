@@ -1,4 +1,5 @@
-import { readLeads, saveLead } from "@/lib/leads";
+import { readEvents, readLeads, saveLead } from "@/lib/leads";
+import { storeEnabled } from "@/lib/store";
 
 const clip = (v: unknown, n = 120) => (typeof v === "string" ? v.trim().slice(0, n) : "");
 
@@ -20,9 +21,10 @@ export async function POST(req: Request) {
   return Response.json({ ok: true, code: lead.code, stored, forwarded });
 }
 
-// Admin export: GET /api/leads with header `x-admin-token: <ADMIN_TOKEN>`
+// Admin export (used by /admin): GET /api/leads with header `x-admin-token: <ADMIN_TOKEN>`
 export async function GET(req: Request) {
   const token = process.env.ADMIN_TOKEN;
   if (!token || req.headers.get("x-admin-token") !== token) return Response.json({ error: "Unauthorized" }, { status: 401 });
-  return Response.json({ leads: await readLeads() });
+  const [leads, events] = await Promise.all([readLeads(), readEvents()]);
+  return Response.json({ leads, events, storage: storeEnabled() ? "upstash" : "local-file" }, { headers: { "cache-control": "no-store" } });
 }

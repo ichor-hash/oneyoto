@@ -17,7 +17,8 @@ Optional environment variables (`.env.local`):
 | Variable | Purpose |
 |---|---|
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for SEO, sitemap and JSON-LD (default `https://www.oneyoto.in`) |
-| `ADMIN_TOKEN` | Enables `GET /api/leads` with header `x-admin-token: <token>` (JSON export of leads) |
+| `KV_REST_API_URL` / `KV_REST_API_TOKEN` | Upstash Redis (set automatically by Vercel → Storage → Upstash for Redis; `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` also work). Stores leads, WhatsApp clicks and referral counts. **Needed on Vercel**, where the disk is read-only |
+| `ADMIN_TOKEN` | Password for the private `/admin` leads page (and `GET /api/leads` with header `x-admin-token`) |
 | `LEAD_WEBHOOK_URL` | Every lead and WhatsApp click is also POSTed here, and the referral count is read from it (`GET ?code=`). Use the Google Apps Script in `scripts/google-apps-script.gs` deployed as a web app on the leads sheet. **Required on Vercel/serverless**, where the disk is read-only |
 
 Leads are appended to `data/leads.jsonl` when the disk is writable (git-ignored).

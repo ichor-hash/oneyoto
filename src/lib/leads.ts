@@ -2,6 +2,7 @@ import "server-only";
 import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
+import { storeEnabled, storeLead, storeList } from "./store";
 
 export type Lead = {
   name: string;
@@ -14,17 +15,36 @@ export type Lead = {
   at: string;
 };
 
-// Local JSON-lines store. On serverless hosts (read-only disk) set LEAD_WEBHOOK_URL
-// (n8n / Zapier / Google Apps Script) and leads are forwarded there as well.
+// Storage, in order: Upstash Redis when configured (see store.ts; this is what Vercel uses),
+// otherwise a local JSON-lines file (dev). LEAD_WEBHOOK_URL, if set, also gets every lead.
 const FILE = path.join(process.cwd(), "data", "leads.jsonl");
 
 export const referralCode = (email: string) =>
   "Y" + crypto.createHash("sha256").update(email.toLowerCase().trim()).digest("hex").slice(0, 7).toUpperCase();
 
 export async function readLeads(): Promise<Lead[]> {
+  if (storeEnabled()) {
+    try {
+      return (await storeList("oy:leads")).map((l) => JSON.parse(l) as Lead);
+    } catch {
+      return [];
+    }
+  }
   try {
     const raw = await fs.readFile(FILE, "utf8");
-    return raw.split("\n").filter(Boolean).map((l) => JSON.parse(l) as Lead);
+    return raw.split("\n").filter(Boolean).map((l) => JSON.parse(l) as Lead).reverse();
+  } catch {
+    return [];
+  }
+}
+
+export type FunnelEvent = { type: string; topic: string; source: string; page: string; at: string };
+
+export async function readEvents(): Promise<FunnelEvent[]> {
+  try {
+    if (storeEnabled()) return (await storeList("oy:events")).map((l) => JSON.parse(l) as FunnelEvent);
+    const raw = await fs.readFile(path.join(process.cwd(), "data", "events.jsonl"), "utf8");
+    return raw.split("\n").filter(Boolean).map((l) => JSON.parse(l) as FunnelEvent).reverse();
   } catch {
     return [];
   }
@@ -34,7 +54,15 @@ export async function saveLead(input: Omit<Lead, "code" | "at">): Promise<{ lead
   const lead: Lead = { ...input, code: referralCode(input.email), at: new Date().toISOString() };
   let stored = false;
   let forwarded = false;
-  try {
+  if (storeEnabled()) {
+    try {
+      await storeLead(lead, JSON.stringify(lead));
+      stored = true;
+    } catch (e) {
+      console.error("lead store failed", e);
+    }
+  }
+  if (!stored) try {
     await fs.mkdir(path.dirname(FILE), { recursive: true });
     await fs.appendFile(FILE, JSON.stringify(lead) + "\n");
     stored = true;
@@ -44,7 +72,7 @@ export async function saveLead(input: Omit<Lead, "code" | "at">): Promise<{ lead
   const hook = process.env.LEAD_WEBHOOK_URL;
   if (hook) {
     try {
-      const r = await fetch(hook, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(lead) });
+      const r = await fetch(hook, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(lead), signal: AbortSignal.timeout(5000) });
       forwarded = r.ok;
     } catch {
       /* ignore */
