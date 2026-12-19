@@ -7,8 +7,8 @@ Srinivasan Ramanujam is a software engineer turned AI product builder and educat
 ## Trainer Achievements and Stats
 
 - 25+ Years in Software Engineering
-- 40,000+ Professionals Trained
-- 50,000+ Students Mentored
+- 95,000+ Professionals & Students Trained
+- 5,000+ Hexaware Staff Trained
 - 1,000+ Educators & Faculty Trained
 - 5 Published Books (Tamil)
 - 8 Years in AI Training & Products
@@ -24,8 +24,11 @@ Srinivasan Ramanujam is a software engineer turned AI product builder and educat
 - People Inc.
 - Fichtner Consulting
 - GLA University
+- SRM Institute of Science & Technology
+- Annai Mira College of Engineering & Technology
+- St. Joseph's College of Engineering
 
-Including 5,000+ Hexaware employees, plus engineering colleges and universities across India.
+Including 5,000+ Hexaware employees, HP ActivateAI events in Chennai, Jaipur and Kochi, and universities including SRM, GLA, AMCET and St. Joseph's.
 
 Campus engagements:
 - SRM — Smart Ration Dispenser Hackathon 2026

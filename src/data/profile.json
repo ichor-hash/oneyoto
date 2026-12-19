@@ -15,19 +15,19 @@
     "Tamil"
   ],
   "hook": "Don't learn AI. Reverse-engineer it.",
-  "subhook": "25 years of building software. 8 years of teaching it. 40,000+ professionals trained. Now I turn engineers into Agentic AI builders, and companies into AI-native teams.",
+  "subhook": "25 years of building software. 8 years of teaching it. 95,000+ professionals and students trained. Now I turn engineers into Agentic AI builders, and companies into AI-native teams.",
   "stats": [
     {
       "value": "25+",
       "label": "Years in Software Engineering"
     },
     {
-      "value": "40,000+",
-      "label": "Professionals Trained"
+      "value": "95,000+",
+      "label": "Professionals & Students Trained"
     },
     {
-      "value": "50,000+",
-      "label": "Students Mentored"
+      "value": "5,000+",
+      "label": "Hexaware Staff Trained"
     },
     {
       "value": "1,000+",
@@ -52,13 +52,16 @@
     "Timken",
     "People Inc.",
     "Fichtner Consulting",
-    "GLA University"
+    "GLA University",
+    "SRM Institute of Science & Technology",
+    "Annai Mira College of Engineering & Technology",
+    "St. Joseph's College of Engineering"
   ],
   "campus": [
     "SRM — Smart Ration Dispenser Hackathon 2026",
     "Annai Mira College of Engineering & Technology — 300+ student industry-roadmap seminar"
   ],
-  "clientNote": "Including 5,000+ Hexaware employees, plus engineering colleges and universities across India.",
+  "clientNote": "Including 5,000+ Hexaware employees, HP ActivateAI events in Chennai, Jaipur and Kochi, and universities including SRM, GLA, AMCET and St. Joseph's.",
   "journey": [
     {
       "years": "2021 – Present",

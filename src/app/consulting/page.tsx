@@ -32,7 +32,7 @@ export default function Consulting() {
             <p className="chip bg-white/20">🏢 For CXOs, L&D heads, engineering leaders & colleges</p>
             <h1 className="mt-4 font-display text-4xl sm:text-5xl font-extrabold leading-tight md:text-6xl">From AI demos to deployed agents, and a team that can run them.</h1>
             <p className="mt-4 max-w-2xl text-lg opacity-95">
-              Most AI projects fail on execution, not technology. One Yoto builds the system <b>and</b> trains the people who own it, with 25 years of engineering and 40,000+ professionals trained behind every engagement.
+              Most AI projects fail on execution, not technology. One Yoto builds the system <b>and</b> trains the people who own it, with 25 years of engineering and 95,000+ professionals and students trained behind every engagement.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a id="book" href={mailto("Agentic AI Readiness Diagnostic — booking", "Company:\nTeam size:\nCurrent AI stack:\nWhat we want to achieve:\n")} className="btn btn-yellow scroll-mt-24">

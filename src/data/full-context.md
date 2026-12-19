@@ -1482,8 +1482,8 @@ Srinivasan Ramanujam is a software engineer turned AI product builder and educat
 ## Trainer Achievements and Stats
 
 - 25+ Years in Software Engineering
-- 40,000+ Professionals Trained
-- 50,000+ Students Mentored
+- 95,000+ Professionals & Students Trained
+- 5,000+ Hexaware Staff Trained
 - 1,000+ Educators & Faculty Trained
 - 5 Published Books (Tamil)
 - 8 Years in AI Training & Products
@@ -1499,8 +1499,11 @@ Srinivasan Ramanujam is a software engineer turned AI product builder and educat
 - People Inc.
 - Fichtner Consulting
 - GLA University
+- SRM Institute of Science & Technology
+- Annai Mira College of Engineering & Technology
+- St. Joseph's College of Engineering
 
-Including 5,000+ Hexaware employees, plus engineering colleges and universities across India.
+Including 5,000+ Hexaware employees, HP ActivateAI events in Chennai, Jaipur and Kochi, and universities including SRM, GLA, AMCET and St. Joseph's.
 
 Campus engagements:
 - SRM — Smart Ration Dispenser Hackathon 2026
@@ -1734,14 +1737,14 @@ Recommended course path: [AI Employee Intensive (GenAI for Professionals) (16h)]
 - The Genesis
 - 25 years
 - 8 years
-- Having trained over 40,000 students and 700 educators through the Ramanujam AI Lab, he is fiercely dedicated to bridging the gap between emerging LLM technologies and practical, high-impact enterprise systems.
+- Having trained over 95,000 professionals and students and 1,000 educators through the Ramanujam AI Lab, he is fiercely dedicated to bridging the gap between emerging LLM technologies and practical, high-impact enterprise systems.
 - The Philosophy
 - Shokunin (職人)
 - 25+
 - Years Engineering
 - Years AI Innovation
-- 40k+
-- Students Trained
+- 95k+
+- Professionals & Students Trained
 - Professional Journey
 - Founder
 - Agentic AI Innovation, LLM Training & Expert AI Services.
@@ -1879,7 +1882,7 @@ Every program ends with a defended capstone and a One Yoto certificate. Certific
 Students and freshers: AI · ML · DL Mastery (40h), then the Agentic AI Developer Program (60h). Developers: Agentic AI Developer (60h), then Forward Deployed Engineer (30h). Leaders: AI Product Manager & AI Leadership (20h). Faculty: AI Train-the-Trainer FDP (30h). Take the AI Career Compass quiz on the site for a personalised path.
 
 ## FAQ: Why Reverse Engineering Works
-Learners meet a working system first, so theory has something to attach to. Deliberate breaking corrects misconceptions on screen, and this is the method used with 40,000+ professionals.
+Learners meet a working system first, so theory has something to attach to. Deliberate breaking corrects misconceptions on screen, and this is the method used with 95,000+ professionals and students.
 
 ## FAQ: Corporate Customisation
 Corporate programs swap in your stack (Azure, AWS, GCP, open models), your data in the labs and your compliance controls (maker–checker HITL, RBAC, audit).

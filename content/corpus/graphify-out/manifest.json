@@ -1,80 +1,80 @@
 {
   "agentic-ai-developer-60hr.md": {
-    "mtime": 1797667109.2284071,
-    "seen": 1797667112.530506,
+    "mtime": 1797680317.7972307,
+    "seen": 1797680322.182637,
     "ast_hash": "8dbc3b80d424f408b5289e1ff049acb3",
     "semantic_hash": ""
   },
   "ai-employee-intensive-16hr.md": {
-    "mtime": 1797667109.2314298,
-    "seen": 1797667112.530517,
+    "mtime": 1797680317.7992752,
+    "seen": 1797680322.1826482,
     "ast_hash": "8a74752d6da9dd1fad76b923cc826311",
     "semantic_hash": ""
   },
   "ai-ml-dl-mastery-40hr.md": {
-    "mtime": 1797667109.227831,
-    "seen": 1797667112.530522,
+    "mtime": 1797680317.7968633,
+    "seen": 1797680322.182654,
     "ast_hash": "9f36bc112de90df6ae2ef0c4e1ab33dc",
     "semantic_hash": ""
   },
   "ai-product-leadership-20hr.md": {
-    "mtime": 1797667109.2301295,
-    "seen": 1797667112.530526,
+    "mtime": 1797680317.7985525,
+    "seen": 1797680322.182658,
     "ast_hash": "6639492bf2142338d28cfd19889339e5",
     "semantic_hash": ""
   },
   "ai-solutions-architect-40hr.md": {
-    "mtime": 1797667109.2291982,
-    "seen": 1797667112.530529,
+    "mtime": 1797680317.7978265,
+    "seen": 1797680322.1826618,
     "ast_hash": "9147cae7d3f496088200bf35fbff88ea",
     "semantic_hash": ""
   },
   "ai-trainer-faculty-fdp-30hr.md": {
-    "mtime": 1797667109.2305434,
-    "seen": 1797667112.530533,
+    "mtime": 1797680317.7989998,
+    "seen": 1797680322.1826649,
     "ast_hash": "4fb558179d0c26df0a5335d43fe2a26d",
     "semantic_hash": ""
   },
   "careers.md": {
-    "mtime": 1797667109.2330537,
-    "seen": 1797667112.530536,
+    "mtime": 1797680317.8004572,
+    "seen": 1797680322.1826692,
     "ast_hash": "3318fee7ea50d3787d22bdd4934e8c9e",
     "semantic_hash": ""
   },
   "concepts.md": {
-    "mtime": 1797667109.232482,
-    "seen": 1797667112.530539,
+    "mtime": 1797680317.7995124,
+    "seen": 1797680322.1826718,
     "ast_hash": "cd3c2b7057776c058efb0718dddc59da",
     "semantic_hash": ""
   },
   "faq.md": {
-    "mtime": 1797667109.233904,
-    "seen": 1797667112.5305421,
-    "ast_hash": "ed095834537e5b7b16c2557f1d174ed9",
+    "mtime": 1797680317.801372,
+    "seen": 1797680322.182675,
+    "ast_hash": "b3085ef6e1119329b851721c7bd1dd75",
     "semantic_hash": ""
   },
   "forward-deployed-engineer-30hr.md": {
-    "mtime": 1797667109.2287946,
-    "seen": 1797667112.530545,
+    "mtime": 1797680317.7975433,
+    "seen": 1797680322.182677,
     "ast_hash": "8e66e6c6f27be89ad981391564ffb2ca",
     "semantic_hash": ""
   },
   "llmops-mlops-engineer-40hr.md": {
-    "mtime": 1797667109.2295656,
-    "seen": 1797667112.5305479,
+    "mtime": 1797680317.7981265,
+    "seen": 1797680322.182681,
     "ast_hash": "cf8e5fa763389525767d1c8fd5f7bb32",
     "semantic_hash": ""
   },
   "oneyoto-site.md": {
-    "mtime": 1797667109.2334673,
-    "seen": 1797667112.5305521,
-    "ast_hash": "c15b0ed0aab6d7066ea8d7b45083e2d1",
+    "mtime": 1797680317.8010278,
+    "seen": 1797680322.182684,
+    "ast_hash": "5997ad5fbd8d1bc8efef198244a31fd6",
     "semantic_hash": ""
   },
   "profile.md": {
-    "mtime": 1797667109.232797,
-    "seen": 1797667112.530554,
-    "ast_hash": "a0938eed65e93a76f6e1a37c9b981dfa",
+    "mtime": 1797680317.7999635,
+    "seen": 1797680322.182687,
+    "ast_hash": "e41bb2e2a033c7c251e840014960f274",
     "semantic_hash": ""
   }
 }

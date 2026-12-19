@@ -34,7 +34,7 @@ const QUESTIONS = [
   { q: "Give me the module list of the Agentic AI Developer 60 hour program", must: ["LangGraph", "MCP"] },
   { q: "What does the Forward Deployed Engineer course teach about client discovery?", must: ["Stakeholder", "discovery"] },
   { q: "Which AI job is at the top in India right now?", must: ["Agentic AI Engineer", "300%"] },
-  { q: "Who is Srinivasan Ramanujam and which companies has he trained?", must: ["Hexaware", "40,000"] },
+  { q: "Who is Srinivasan Ramanujam and which companies has he trained?", must: ["Hexaware", "95,000"] },
   { q: "How do I contact the trainer?", must: ["srinivasan@oneyoto.in"] },
   { q: "What is the reverse engineering teaching method?", must: ["Break Down", "Rebuild"] },
   { q: "Which course should a fresher take first?", must: ["AI · ML · DL Mastery"] },

@@ -207,8 +207,8 @@ def cover(c, course):
     c.setFont("Body", 8.8)
     for i, t in enumerate([
         "25+ yrs software engineering · IBM · Thomson Reuters · Infosys · Accenture · TCS",
-        "40,000+ professionals · 50,000+ students · 1,000+ educators trained",
-        "Clients: HP · Hexaware · AstraZeneca · John Deere · Amdocs · Timken",
+        "95,000+ professionals & students · 5,000+ at Hexaware · 1,000+ educators trained",
+        "Clients: HP · Hexaware · AstraZeneca · John Deere · Amdocs · Timken · SRM · GLA",
     ]):
         c.drawString(66 * mm, cy + (25 - i * 6) * mm, t)
     c.setFillColor(RED)

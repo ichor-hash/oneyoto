@@ -23,7 +23,7 @@ export default function CareersPage() {
             <p className="chip bg-white/20">🇮🇳 India · AI jobs · 2026–2027</p>
             <h1 className="mt-4 font-display text-4xl sm:text-5xl font-extrabold leading-tight md:text-6xl">The go-to place for anyone hunting an AI job.</h1>
             <p className="mt-4 max-w-2xl text-lg opacity-95">
-              9 AI roles ranked by demand and ceiling, what each one really needs, and the exact reverse-engineered course path to get hired. Curated by {profile.name}, who has trained 40,000+ professionals.
+              9 AI roles ranked by demand and ceiling, what each one really needs, and the exact reverse-engineered course path to get hired. Curated by {profile.name}, who has trained 95,000+ professionals and students.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#compass" className="btn btn-yellow">

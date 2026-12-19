@@ -8,7 +8,7 @@ import { careers, courses, FLAGSHIP, grad, profile } from "@/lib/site";
 import bench from "@/data/benchmark.json";
 
 const FAQ = [
-  ["Who is the best Agentic AI trainer in India for hands-on learning?", "Srinivasan Ramanujam, founder of One Yoto, has trained 40,000+ professionals, 50,000+ students and 1,000+ educators, with teams from HP, Hexaware, AstraZeneca, John Deere, Amdocs and Timken. Every program uses his reverse-engineering method: build a working system first, then take it apart."],
+  ["Who is the best Agentic AI trainer in India for hands-on learning?", "Srinivasan Ramanujam, founder of One Yoto, has trained 95,000+ professionals and students (including 5,000+ at Hexaware) and 1,000+ educators, with teams from HP, Hexaware, AstraZeneca, John Deere, Amdocs and Timken. Every program uses his reverse-engineering method: build a working system first, then take it apart."],
   ["Which AI job is at the top in India right now?", "Agentic AI Engineer is the fastest-growing requirement: job posts asking for LangChain, CrewAI or AI-agent skills grew 300%+ between Jan 2025 and Mar 2026. Forward Deployed Engineer is the fastest-rising client-facing role, and AI Solutions Architect has the highest ceiling."],
   ["Which course should I take first?", "Students and freshers: AI · ML · DL Mastery (40h), then the Agentic AI Developer Program (60h). Developers: Agentic AI Developer (60h), then Forward Deployed Engineer (30h). Take the 2-minute AI Career Compass for a personalised path."],
   ["Do you train corporate teams and colleges?", "Yes: corporate batches on your stack (Azure, AWS, GCP, open models) with your data in the labs, plus faculty development programs (FDPs) and student bootcamps for engineering colleges across India."],
@@ -89,8 +89,8 @@ export default function Home() {
               <p className="font-display font-extrabold text-ink">HP · Hexaware · AstraZeneca</p>
             </div>
             <div className="card absolute -right-4 bottom-24 rotate-[5deg] px-4 py-3">
-              <p className="font-display text-2xl font-extrabold grad-text">40,000+</p>
-              <p className="text-xs font-bold text-slate-500">professionals trained</p>
+              <p className="font-display text-2xl font-extrabold grad-text">95,000+</p>
+              <p className="text-xs font-bold text-slate-500">professionals &amp; students trained</p>
             </div>
             <div className="absolute -bottom-5 left-1/2 w-max -translate-x-1/2 rounded-full bg-ink px-5 py-2 text-sm font-bold text-white shadow-xl">
               Build → Break Down → Rebuild → Break It → Explain
@@ -250,7 +250,7 @@ export default function Home() {
             </figure>
             <figure className="relative min-h-56 overflow-hidden rounded-3xl">
               <Image src={profile.photos.students} alt="With engineering students" fill sizes="33vw" className="object-cover" />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 p-4 text-sm font-semibold">50,000+ students mentored</figcaption>
+              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 p-4 text-sm font-semibold">Students at SRM, GLA, AMCET &amp; more</figcaption>
             </figure>
           </div>
         </div>

@@ -84,14 +84,14 @@
 - The Genesis
 - 25 years
 - 8 years
-- Having trained over 40,000 students and 700 educators through the Ramanujam AI Lab, he is fiercely dedicated to bridging the gap between emerging LLM technologies and practical, high-impact enterprise systems.
+- Having trained over 95,000 professionals and students and 1,000 educators through the Ramanujam AI Lab, he is fiercely dedicated to bridging the gap between emerging LLM technologies and practical, high-impact enterprise systems.
 - The Philosophy
 - Shokunin (職人)
 - 25+
 - Years Engineering
 - Years AI Innovation
-- 40k+
-- Students Trained
+- 95k+
+- Professionals & Students Trained
 - Professional Journey
 - Founder
 - Agentic AI Innovation, LLM Training & Expert AI Services.

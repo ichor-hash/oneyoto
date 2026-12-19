@@ -19,7 +19,7 @@ export default function TrainerCard({ accent = ["#7C3AED", "#EC4899"], context =
           </p>
           <p className="mt-3 text-slate-600">
             25+ years building software at IBM, Thomson Reuters, Infosys, Accenture and TCS. 8 years teaching it.{" "}
-            <b>40,000+ professionals, 50,000+ students and 1,000+ educators</b> trained, with teams from HP, Hexaware, AstraZeneca, John Deere, Amdocs and Timken.
+            <b>95,000+ professionals and students and 1,000+ educators</b> trained (5,000+ at Hexaware alone), with teams from HP, Hexaware, AstraZeneca, John Deere, Amdocs and Timken.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <a href={mailto(`Enquiry about ${context}`)} className="btn btn-primary !py-2.5 text-sm">

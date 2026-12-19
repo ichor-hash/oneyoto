@@ -5,9 +5,9 @@ import Linkedin from "@/components/LinkedinIcon";
 import { mailto, profile } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Srinivasan Ramanujam: 25 Years of Engineering, 40,000+ Trained",
+  title: "About Srinivasan Ramanujam: 25 Years of Engineering, 95,000+ Trained",
   description:
-    "Srinivasan Ramanujam, founder of One Yoto: software engineer turned Agentic AI product builder and trainer. IBM, Thomson Reuters, Infosys, Accenture, TCS. 40,000+ professionals, 50,000+ students and 1,000+ educators trained. Author of 5 Tamil books.",
+    "Srinivasan Ramanujam, founder of One Yoto: software engineer turned Agentic AI product builder and trainer. IBM, Thomson Reuters, Infosys, Accenture, TCS. 95,000+ professionals and students (including 5,000+ at Hexaware) and 1,000+ educators trained. Author of 5 Tamil books.",
   alternates: { canonical: "/about" },
 };
 

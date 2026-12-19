@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s | One Yoto · Srinivasan Ramanujam",
   },
   description:
-    "Learn Agentic AI, GenAI, ML & DL the reverse-engineering way with Srinivasan Ramanujam, founder of One Yoto. 40,000+ professionals trained. Free course TOCs for AI·ML·DL (40h), Agentic AI Developer (60h), Forward Deployed Engineer (30h) and top AI careers in India.",
+    "Learn Agentic AI, GenAI, ML & DL the reverse-engineering way with Srinivasan Ramanujam, founder of One Yoto. 95,000+ professionals and students trained. Free course TOCs for AI·ML·DL (40h), Agentic AI Developer (60h), Forward Deployed Engineer (30h) and top AI careers in India.",
   keywords: profile.keywords,
   authors: [{ name: profile.name, url: profile.linkedin }],
   creator: profile.name,
