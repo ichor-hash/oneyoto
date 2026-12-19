@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# leads captured locally
+/data/leads.jsonl
+# graphify outputs (regenerate with npm run graphify / benchmark)
+content/codegraph/
+content/corpus/graphify-out/cache/
+content/corpus/graphify-out/.graphify_*

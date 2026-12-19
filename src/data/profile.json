@@ -1,0 +1,65 @@
+{
+  "name": "Srinivasan Ramanujam",
+  "title": "India's Agentic AI Trainer & Consultant",
+  "headline": "Founder, One Yoto · GenAI & Agentic AI Consultant · Corporate & Academic Trainer",
+  "brand": "One Yoto",
+  "brandLine": "An Agentic AI Product Development Company",
+  "email": "srinivasan@oneyoto.in",
+  "linkedin": "https://www.linkedin.com/in/writersrinivasan",
+  "website": "https://www.oneyoto.in",
+  "location": "Chennai, Tamil Nadu, India",
+  "languages": ["English", "Tamil"],
+  "hook": "Don't learn AI. Reverse-engineer it.",
+  "subhook": "25 years of building software. 8 years of teaching it. 40,000+ professionals trained. Now I turn engineers into Agentic AI builders, and companies into AI-native teams.",
+  "stats": [
+    { "value": "25+", "label": "Years in Software Engineering" },
+    { "value": "40,000+", "label": "Professionals Trained" },
+    { "value": "50,000+", "label": "Students Mentored" },
+    { "value": "1,000+", "label": "Educators & Faculty Trained" },
+    { "value": "5", "label": "Published Books (Tamil)" },
+    { "value": "8", "label": "Years in AI Training & Products" }
+  ],
+  "about": "Srinivasan Ramanujam is a software engineer turned AI product builder and educator. With 25 years in software engineering, including leadership roles at IBM, Truven Health Analytics (IBM Watson Health), Thomson Reuters, Infosys, Accenture and TCS, and 8 years dedicated to AI training and product development, he founded One Yoto to design and ship production-grade Agentic AI systems while training the people who build and run them. His programmes take learners from GenAI foundations to deployed multi-agent applications, and have reached engineering students, PhD scholars, faculty members and enterprise leadership teams.",
+  "clients": ["HP", "Hexaware", "AstraZeneca", "John Deere", "Amdocs", "Timken", "People Inc.", "Fichtner Consulting", "GLA University"],
+  "campus": ["SRM — Smart Ration Dispenser Hackathon 2026", "Annai Mira College of Engineering & Technology — 300+ student industry-roadmap seminar"],
+  "clientNote": "Including 5,000+ Hexaware employees, plus engineering colleges and universities across India.",
+  "journey": [
+    { "years": "2021 – Present", "role": "Founder", "org": "One Yoto — An Agentic AI Product Development Company", "note": "Agentic AI products, LLM pipelines, RAG systems and enterprise AI training" },
+    { "years": "2017 – 2021", "role": "Founder", "org": "Career Mudhra", "note": "Ed-tech and career-development platform; placement-readiness training for thousands of learners across Tamil Nadu" },
+    { "years": "2017", "role": "Deputy Manager", "org": "IBM", "note": "Healthcare analytics data systems" },
+    { "years": "2013 – 2016", "role": "Assistant Manager – SAS", "org": "Truven Health Analytics (IBM Watson Health)", "note": "Above & Beyond Award" },
+    { "years": "2010 – 2012", "role": "Lead – SAS", "org": "Thomson Reuters", "note": "Clinical and enterprise data systems" },
+    { "years": "2009 – 2010", "role": "Technology Lead", "org": "Infosys", "note": "Managed the Healthcare & Insurance technology team" },
+    { "years": "2008 – 2009", "role": "Lead – SAS", "org": "Accenture", "note": "Managed the Clinical SAS team" },
+    { "years": "2006 – 2007", "role": "Clinical Statistical Analyst", "org": "Tata Consultancy Services", "note": "Clinical trial datasets, SAS macros and validation" }
+  ],
+  "expertise": ["Generative AI", "Agentic AI", "RAG Architecture", "LangChain", "LangGraph", "CrewAI", "OpenAI Agents SDK", "Model Context Protocol (MCP)", "Claude Code", "n8n Automation", "Azure AI Foundry", "Azure AI Search", "Prompt Engineering", "Vector Databases", "AI Product Development", "Curriculum Design"],
+  "books": ["The Power of Teaching", "The Power of Counseling", "Where is my Customer?", "Ungal Kathai Enna?", "Panam Ungal Pirappurimai"],
+  "methodology": [
+    { "step": "Build", "emoji": "🛠️", "text": "Start with a working AI system in your hands within the first 20 minutes. No slides first." },
+    { "step": "Break Down", "emoji": "🔍", "text": "Reverse-engineer that exact artifact, from output back to mechanism. Theory arrives when you have something to hang it on." },
+    { "step": "Rebuild", "emoji": "🧱", "text": "Reconstruct it from a blank file with a twist (new data, new feature) so you transfer the skill instead of copy-pasting." },
+    { "step": "Break It", "emoji": "💥", "text": "Deliberately break it: leaked labels, exploding learning rates, starved retrieval, prompt injection. Then diagnose it." },
+    { "step": "Explain", "emoji": "🎤", "text": "Teach the trade-off back. If you can't explain what you built, you don't understand it yet." }
+  ],
+  "yotoTest": "Can I explain it, build it, debug it, evaluate it, and say when NOT to use it?",
+  "consulting": [
+    { "title": "Agentic AI Readiness Diagnostic", "text": "A 60-minute diagnostic for your leadership and engineering leads that shows concrete skill and architecture gaps.", "cta": "Book a diagnostic" },
+    { "title": "Agentic AI Product Development", "text": "Multi-agent systems, RAG copilots and workflow automation, from discovery to deployed product, built by One Yoto.", "cta": "Start a project" },
+    { "title": "Corporate AI Academy", "text": "Custom 1-day to 60-hour programs for your stack (Azure, AWS, open models), with your data in the labs.", "cta": "Train my team" },
+    { "title": "Faculty Development & Campus AI", "text": "FDPs, student bootcamps and industry-aligned curricula for engineering colleges and universities.", "cta": "Partner with us" },
+    { "title": "CXO & Board AI Briefings", "text": "Boardroom-calibrated AI demos and 90-day transformation roadmaps for directors and founders.", "cta": "Brief my board" },
+    { "title": "Token & Cost Optimisation", "text": "Cut LLM bills with graph-scoped context (Graphify), caching and model routing, measured before and after.", "cta": "Audit my AI costs" }
+  ],
+  "keywords": [
+    "Agentic AI trainer India", "Agentic AI course Chennai", "best AI trainer in India", "Agentic AI consultant India", "GenAI corporate training India", "LangGraph training", "Forward Deployed Engineer course", "AI ML DL course 40 hours", "Agentic AI developer course", "AI faculty development programme", "RAG training India", "MCP training", "AI career roadmap India", "AI jobs India 2026", "One Yoto", "Srinivasan Ramanujam"
+  ],
+  "photos": {
+    "headshot": "/images/srinivasan-headshot.jpg",
+    "stage": "/images/srinivasan-srm-stage.jpg",
+    "award": "/images/srinivasan-srm-award.jpg",
+    "students": "/images/srinivasan-srm-students.jpg",
+    "group": "/images/srinivasan-srm-group.jpg",
+    "logo": "/images/oneyoto-logo.png"
+  }
+}

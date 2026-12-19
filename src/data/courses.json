@@ -1,0 +1,672 @@
+[
+  {
+    "slug": "ai-ml-dl-mastery-40hr",
+    "code": "YOTO-AIML-40",
+    "title": "AI · ML · DL Mastery",
+    "tagline": "Predict first. Explain later. Ship a model that works.",
+    "hours": 40,
+    "format": "5 days × 8 hours or 10 weekends × 4 hours · 70% hands-on",
+    "level": "Beginner → Intermediate",
+    "audience": "Engineering students, freshers, career switchers, and developers moving into AI",
+    "prerequisites": "Basic Python (variables, loops, functions). A pre-course primer notebook is provided.",
+    "colors": ["#FF6B6B", "#FFB020"],
+    "hook": "Most AI courses start with definitions. This one starts with a working model in your hands in the first 20 minutes, then we take it apart.",
+    "roles": ["Machine Learning Engineer", "Data Scientist", "AI Engineer (Associate)"],
+    "outcomes": [
+      "Explain the AI → ML → DL → NLP → GenAI → Agentic AI stack with a single layered diagram",
+      "Build, evaluate and tune classical ML models with scikit-learn on real, messy data",
+      "Train neural networks and CNNs in PyTorch and diagnose over/under-fitting from curves",
+      "Understand embeddings, attention and transformers well enough to debug them",
+      "Deploy a model as an API with a simple UI and defend design choices in a live panel"
+    ],
+    "tools": ["Python", "NumPy", "Pandas", "scikit-learn", "PyTorch", "Hugging Face", "Streamlit", "FastAPI", "Google Colab", "GitHub"],
+    "modules": [
+      {
+        "no": 1,
+        "title": "The AI Landscape — Reverse-Engineered",
+        "hours": 5,
+        "startFrom": "A live spam filter, a face-unlock demo and a ChatGPT-style chatbot. Learners use all three, then classify which layer of AI each one sits in.",
+        "topics": [
+          "AI vs ML vs DL vs NLP vs GenAI vs Agentic AI: the layered taxonomy",
+          "Rules-based systems vs learned systems: when NOT to use ML",
+          "Supervised, unsupervised, reinforcement and self-supervised learning",
+          "The ML lifecycle: problem framing → data → model → evaluation → deployment → monitoring",
+          "Python for AI refresher: NumPy arrays, Pandas DataFrames, vectorisation",
+          "Industry map: who hires for which layer in India (product, services, GCCs, startups)"
+        ],
+        "lab": "Run a pre-built house-price predictor, change one feature, and predict how the output will move before you run it.",
+        "breakIt": "Feed the model data from a different city and watch it fail. This introduces distribution shift on Day 1.",
+        "deliverable": "Personal AI taxonomy map plus a one-page 'where AI fits in my domain' note"
+      },
+      {
+        "no": 2,
+        "title": "Data First: Wrangling, EDA & Feature Engineering",
+        "hours": 5,
+        "startFrom": "A finished, beautiful dashboard. Learners reverse-engineer which cleaning steps produced it from the raw CSV.",
+        "topics": [
+          "Loading, profiling and cleaning real datasets (missing values, outliers, duplicates)",
+          "Exploratory Data Analysis with Pandas, Matplotlib and Seaborn",
+          "Descriptive statistics, distributions, correlation vs causation",
+          "Feature engineering: encoding, scaling, binning, date/time and text features",
+          "Train / validation / test splits and data leakage traps",
+          "Telling the data story: from notebook to business insight"
+        ],
+        "lab": "Clean a deliberately messy placement-records dataset and present three insights to a 'hiring manager'.",
+        "breakIt": "Leak the target into a feature. Accuracy jumps to 99% and learners have to find out why that is a lie.",
+        "deliverable": "Clean dataset, EDA notebook and a three-slide insight story"
+      },
+      {
+        "no": 3,
+        "title": "Classical Machine Learning That Ships",
+        "hours": 5,
+        "startFrom": "A trained loan-approval model. Learners inspect its decisions and coefficients before learning the algorithm.",
+        "topics": [
+          "Linear and logistic regression: intuition, loss functions and gradient descent",
+          "Decision trees, Random Forest and Gradient Boosting (XGBoost, LightGBM)",
+          "k-NN, SVM and Naive Bayes: when each one wins",
+          "Unsupervised learning: k-Means, DBSCAN, PCA for dimensionality reduction",
+          "Pipelines in scikit-learn: reproducible preprocessing plus model",
+          "Baselines first: why a dumb baseline is your most important model"
+        ],
+        "lab": "Build a churn predictor three ways (logistic regression, Random Forest, XGBoost) and choose one with evidence.",
+        "breakIt": "Remove the baseline comparison and see how a 'great' model is actually worse than predicting the majority class.",
+        "deliverable": "Model comparison report with a recommendation"
+      },
+      {
+        "no": 4,
+        "title": "Evaluation, Tuning & Explainability",
+        "hours": 5,
+        "startFrom": "Two models with the same accuracy and very different business cost. Learners work out which one to ship.",
+        "topics": [
+          "Confusion matrix, precision, recall, F1, ROC-AUC, PR curves",
+          "Regression metrics: MAE, RMSE, R² and their business meaning",
+          "Cross-validation, hyperparameter tuning (Grid, Random, Optuna)",
+          "Bias–variance trade-off, overfitting and regularisation",
+          "Explainability with SHAP and feature importance",
+          "Responsible AI: fairness checks, bias in data, model cards"
+        ],
+        "lab": "Tune the churn model with Optuna and produce a SHAP explanation for a single customer decision.",
+        "breakIt": "Optimise only for accuracy on imbalanced data and watch recall collapse.",
+        "deliverable": "Model card covering metrics, limits and fairness notes"
+      },
+      {
+        "no": 5,
+        "title": "Deep Learning Foundations with PyTorch",
+        "hours": 5,
+        "startFrom": "A handwritten-digit recogniser running in the browser. Learners draw digits to fool it, then open the network.",
+        "topics": [
+          "Neurons, layers, activations and the forward pass",
+          "Backpropagation and optimisers (SGD, Adam) with intuition, not just maths",
+          "PyTorch tensors, autograd, Dataset/DataLoader and training loops",
+          "Loss curves: reading under-fitting, over-fitting and divergence",
+          "Regularisation: dropout, batch norm, early stopping, data augmentation",
+          "GPUs, Colab and experiment tracking basics"
+        ],
+        "lab": "Write a training loop from scratch for a fashion-item classifier and plot learning curves.",
+        "breakIt": "Set the learning rate 100× too high, watch the loss explode, then diagnose it from the curve.",
+        "deliverable": "Trained MLP with documented learning-curve diagnosis"
+      },
+      {
+        "no": 6,
+        "title": "Computer Vision: CNNs & Transfer Learning",
+        "hours": 5,
+        "startFrom": "A working plant-disease detector. Learners visualise what each convolution layer 'sees'.",
+        "topics": [
+          "Convolutions, filters, pooling and feature maps",
+          "Classic architectures: LeNet → VGG → ResNet (why skip connections matter)",
+          "Transfer learning and fine-tuning pre-trained models",
+          "Object detection and segmentation overview (YOLO, U-Net)",
+          "Vision Transformers (ViT) and multimodal models (CLIP)",
+          "Edge deployment considerations"
+        ],
+        "lab": "Fine-tune a ResNet on a 5-class custom image dataset collected by the cohort.",
+        "breakIt": "Train on images from one phone camera and test on another, so learners see domain shift in vision.",
+        "deliverable": "Fine-tuned image classifier with Grad-CAM visual explanations"
+      },
+      {
+        "no": 7,
+        "title": "NLP, Embeddings & Transformers",
+        "hours": 5,
+        "startFrom": "A semantic search box that finds 'cheap laptop' when you type 'budget notebook'. Learners reverse-engineer how it understands meaning.",
+        "topics": [
+          "Text preprocessing, tokenisation (BPE, WordPiece) and spaCy pipelines",
+          "Bag-of-words and TF-IDF compared with dense embeddings (Word2Vec, sentence-transformers)",
+          "RNN/LSTM in brief, and why attention replaced them",
+          "Self-attention, multi-head attention and the Transformer block",
+          "BERT vs GPT: encoder, decoder and encoder–decoder families",
+          "Hugging Face pipelines and fine-tuning a small transformer"
+        ],
+        "lab": "Build a sentiment classifier twice (TF-IDF + logistic regression, then a fine-tuned DistilBERT) and compare.",
+        "breakIt": "Test the model on sarcasm and code-mixed Tamil–English (Tanglish) text and catalogue the failures.",
+        "deliverable": "Embedding-powered semantic search demo"
+      },
+      {
+        "no": 8,
+        "title": "From Model to Product + Capstone",
+        "hours": 5,
+        "startFrom": "A deployed ML app with a URL. Learners trace a request from browser to model and back.",
+        "topics": [
+          "Serialising models (joblib, ONNX, TorchScript)",
+          "Serving with FastAPI; UI with Streamlit or Gradio",
+          "Docker basics and cloud deployment options",
+          "Intro to MLOps: versioning, monitoring and drift",
+          "Bridge to GenAI: where LLMs and agents take over from classical ML",
+          "Capstone build, panel defence and portfolio packaging"
+        ],
+        "lab": "Capstone: ship an end-to-end ML product (data → model → API → UI) on a problem from your own domain.",
+        "breakIt": "The panel injects a bad input live. Your app must handle it gracefully.",
+        "deliverable": "Deployed capstone, GitHub repo, README and a 3-minute demo video"
+      }
+    ],
+    "capstones": [
+      "Placement-readiness predictor for engineering colleges",
+      "Crop-disease detector for Tamil Nadu farmers (vision)",
+      "Customer-review intelligence dashboard (NLP)",
+      "Hospital readmission risk model with SHAP explanations"
+    ],
+    "certification": "One Yoto Certified AI·ML·DL Practitioner: ≥75% across module quizzes plus a working, defended capstone."
+  },
+  {
+    "slug": "agentic-ai-developer-60hr",
+    "code": "YOTO-AGENT-60",
+    "title": "Agentic AI Developer Program",
+    "tagline": "From AI·ML·DL foundations to production multi-agent systems in 60 hours.",
+    "hours": 60,
+    "format": "12 modules × 5 hours · cohort or corporate · 70% hands-on",
+    "level": "Intermediate → Advanced",
+    "audience": "Software developers, data/ML engineers, tech leads and ambitious final-year students",
+    "prerequisites": "Comfortable with Python and REST APIs. Modules 1–3 compress the AI·ML·DL foundations.",
+    "colors": ["#7C3AED", "#EC4899"],
+    "hook": "Most 'Agentic AI courses' teach API calls. This one teaches architecture, the part that survives the next model release.",
+    "roles": ["Agentic AI Engineer", "GenAI / LLM Engineer", "AI Engineer", "AI Solutions Architect (track)"],
+    "outcomes": [
+      "Explain the full AI stack from ML and DL to GenAI and Agentic AI, and choose the least-autonomous design that works",
+      "Engineer prompts and structured outputs (ReAct, CoT, self-reflection, JSON schemas)",
+      "Build production RAG: chunking, embeddings, hybrid search, reranking and citations",
+      "Design stateful agents with LangGraph: tools, memory, checkpoints and human-in-the-loop",
+      "Orchestrate multi-agent teams with CrewAI and the OpenAI Agents SDK, connected through MCP and A2A",
+      "Evaluate, guard, observe and deploy agentic systems with cost and latency budgets"
+    ],
+    "tools": ["Python", "PyTorch", "Hugging Face", "LangChain", "LangGraph", "CrewAI", "OpenAI Agents SDK", "MCP", "Groq", "Ollama", "ChromaDB", "FAISS", "Azure AI Search", "LangSmith", "Ragas", "FastAPI", "Docker", "n8n", "Claude Code"],
+    "modules": [
+      {
+        "no": 1,
+        "title": "AI · ML Foundations for Agent Builders",
+        "hours": 5,
+        "startFrom": "A working agent that books a meeting. Learners peel it layer by layer down to the ML underneath.",
+        "topics": [
+          "The layered taxonomy: AI → ML → DL → NLP → GenAI → Agentic AI",
+          "Supervised and unsupervised learning, evaluation metrics, overfitting",
+          "Scikit-learn pipelines, and baselines vs models",
+          "Where classical ML still beats LLMs (cost, latency, determinism)",
+          "Data thinking: what is in the data, what is missing, what is suspicious"
+        ],
+        "lab": "Build a ticket-priority classifier, later reused as a tool inside an agent.",
+        "breakIt": "Replace the classifier with an LLM call and compare cost, latency and consistency.",
+        "deliverable": "Deployed classifier tool with a JSON API"
+      },
+      {
+        "no": 2,
+        "title": "Deep Learning & Transformers Demystified",
+        "hours": 5,
+        "startFrom": "A tiny GPT trained live on Thirukkural couplets, generating Tamil-style text.",
+        "topics": [
+          "Neural networks, backprop and PyTorch training loops",
+          "Embeddings and vector spaces: meaning as geometry",
+          "Attention, Transformer blocks and positional encoding",
+          "Pre-training, fine-tuning, instruction tuning and RLHF/DPO",
+          "Tokens, context windows, temperature, top-p, and why outputs vary"
+        ],
+        "lab": "Visualise attention heads on a sentence and break tokenisation with Tamil and code.",
+        "breakIt": "Overflow the context window and observe the 'lost in the middle' effect.",
+        "deliverable": "Annotated mini-transformer notebook"
+      },
+      {
+        "no": 3,
+        "title": "GenAI Foundations & Choosing an LLM",
+        "hours": 5,
+        "startFrom": "The same question sent to five LLMs side by side, with different answers, costs and speeds.",
+        "topics": [
+          "Closed vs open models (GPT, Claude, Gemini, Llama, Mistral, Qwen, DeepSeek)",
+          "LLM selection framework: quality, latency, cost, context, privacy, licence",
+          "Inference providers: Groq, OpenAI, Anthropic, Azure AI Foundry, Ollama (local)",
+          "Multimodal GenAI: vision, speech, image generation",
+          "Hallucination: why it happens and system-level mitigations",
+          "AI app builders (Lovable, Bolt, Replit Agent) and their place in prototyping"
+        ],
+        "lab": "Build an LLM router that picks the cheapest model meeting a quality bar.",
+        "breakIt": "Ask about events after the model's training cutoff and document the hallucinations.",
+        "deliverable": "LLM selection scorecard for a real use case"
+      },
+      {
+        "no": 4,
+        "title": "Prompt & Context Engineering",
+        "hours": 5,
+        "startFrom": "A prompt that produces perfect JSON 100 times in a row. Learners reverse-engineer why it is so robust.",
+        "topics": [
+          "Zero-shot, few-shot, role and meta-prompting",
+          "Reasoning patterns: Chain-of-Thought, ReAct, Self-Reflection, Tree-of-Thought",
+          "Structured output with JSON Schema and Pydantic, plus function/tool calling",
+          "Context engineering: what goes into the window, in what order, at what cost",
+          "Prompt injection and jailbreaks: defensive prompting",
+          "Prompt versioning and regression testing"
+        ],
+        "lab": "Build a resume-to-JD matcher returning validated structured output.",
+        "breakIt": "Inject 'ignore previous instructions' inside a resume and harden the pipeline.",
+        "deliverable": "Versioned prompt library with tests"
+      },
+      {
+        "no": 5,
+        "title": "LangChain & RAG Fundamentals",
+        "hours": 5,
+        "startFrom": "A chatbot that answers questions from a 200-page HR policy with citations.",
+        "topics": [
+          "LangChain building blocks: models, prompts, output parsers, runnables (LCEL)",
+          "Document loaders and chunking strategies (fixed, recursive, semantic, structural)",
+          "Embedding models and vector databases (ChromaDB, FAISS, pgvector)",
+          "The RAG pipeline: retrieve → augment → generate → cite",
+          "Memory: conversation buffers, summaries and long-term memory",
+          "When RAG beats fine-tuning, and when it doesn't"
+        ],
+        "lab": "Build a cited Q&A assistant over your college's or company's documents.",
+        "breakIt": "Starve retrieval with tiny chunks and watch grounded answers turn into fiction.",
+        "deliverable": "Working RAG app with source citations"
+      },
+      {
+        "no": 6,
+        "title": "Advanced & Enterprise RAG",
+        "hours": 5,
+        "startFrom": "Two RAG systems on the same data, one scoring 52% and the other 91% on an eval set. Learners find the difference.",
+        "topics": [
+          "Hybrid search (BM25 + vectors), reranking (cross-encoders) and query rewriting",
+          "Parent–child, multi-vector and GraphRAG / knowledge-graph retrieval",
+          "Token optimisation: graph-scoped context vs full-context stuffing (Graphify case study)",
+          "Azure AI Search: indexes, skillsets, semantic ranker, security trimming",
+          "RAG evaluation with Ragas: faithfulness, relevancy, context precision",
+          "Caching, cost controls and latency budgets"
+        ],
+        "lab": "Upgrade the Module 5 RAG with hybrid search plus reranking, and prove the gain with Ragas.",
+        "breakIt": "Introduce outdated documents and design a freshness strategy.",
+        "deliverable": "Eval report showing a measured improvement"
+      },
+      {
+        "no": 7,
+        "title": "LangGraph: Stateful Agentic Workflows",
+        "hours": 5,
+        "startFrom": "A LangGraph agent with a visible graph that researches, drafts and asks a human for approval.",
+        "topics": [
+          "Chatbot vs workflow vs agent: the autonomy ladder",
+          "LangGraph core: StateGraph, nodes, edges, conditional routing, reducers",
+          "Tool calling, ToolNode and the ReAct agent loop",
+          "Checkpointing, persistence, time-travel debugging",
+          "Human-in-the-loop with interrupts (the maker–checker pattern)",
+          "Streaming tokens and intermediate steps to a UI"
+        ],
+        "lab": "Build a 'placement-officer agent' that screens resumes, schedules interviews and pauses for human approval.",
+        "breakIt": "Create an infinite tool-calling loop, then add recursion limits and guard edges.",
+        "deliverable": "LangGraph agent with HITL and persistence"
+      },
+      {
+        "no": 8,
+        "title": "Multi-Agent Systems & Orchestration",
+        "hours": 5,
+        "startFrom": "A three-agent 'AI team' (researcher, writer, critic) producing a market report.",
+        "topics": [
+          "Orchestration patterns: supervisor, hierarchical, swarm, plan-and-execute",
+          "LangGraph multi-agent: subgraphs, handoffs, shared vs private state",
+          "CrewAI: roles, goals, tasks, crews and flows",
+          "OpenAI Agents SDK: agents, handoffs, guardrails, tracing",
+          "Choosing a framework: trade-offs and lock-in",
+          "Agent-to-agent communication and failure isolation"
+        ],
+        "lab": "Rebuild the same AI team in LangGraph and CrewAI and compare control, cost and debuggability.",
+        "breakIt": "Let two agents disagree forever and design a termination and arbitration policy.",
+        "deliverable": "Framework comparison memo plus working multi-agent system"
+      },
+      {
+        "no": 9,
+        "title": "MCP, A2A & Tool Ecosystems",
+        "hours": 5,
+        "startFrom": "Claude Code / Claude Desktop operating a real database through an MCP server built in class.",
+        "topics": [
+          "Model Context Protocol: servers, clients, tools, resources, prompts",
+          "Building and securing an MCP server (auth, scopes, rate limits)",
+          "Agent-to-Agent (A2A) protocol and agent cards; ANP, AP2 and UCP landscape",
+          "Workflow automation with n8n plus agents",
+          "AI pair-programming: Claude Code, Cursor, Copilot, skills and sub-agents",
+          "Computer-use and browser agents: power and risk"
+        ],
+        "lab": "Expose your RAG and classifier as MCP tools and use them from two different AI clients.",
+        "breakIt": "Attempt a tool-poisoning attack on your MCP server and patch it.",
+        "deliverable": "Published MCP server with documentation"
+      },
+      {
+        "no": 10,
+        "title": "Evaluation, Guardrails & Observability",
+        "hours": 5,
+        "startFrom": "An agent that passes a demo and fails in production. Learners study its traces to find out why.",
+        "topics": [
+          "Evaluating agents: task success, trajectory evals, LLM-as-judge and its pitfalls",
+          "Golden datasets, regression suites and CI for prompts and agents",
+          "Guardrails: input/output validation, PII redaction, policy checks",
+          "Observability: LangSmith / Langfuse traces, token and cost dashboards",
+          "Responsible and secure AI: OWASP LLM Top 10, data governance",
+          "Fintech and healthcare compliance mapping (RBAC, audit trails, maker–checker)"
+        ],
+        "lab": "Add an eval suite plus guardrails to your LangGraph agent and gate deployment on it.",
+        "breakIt": "Red-team a classmate's agent and file reproducible bug reports.",
+        "deliverable": "Eval dashboard and red-team report"
+      },
+      {
+        "no": 11,
+        "title": "LLMOps & Production Deployment",
+        "hours": 5,
+        "startFrom": "A one-click deployed agent API with autoscaling, logs and a cost alert.",
+        "topics": [
+          "Serving agents with FastAPI, LangGraph Platform and serverless",
+          "Docker, CI/CD, secrets management and BYOK patterns",
+          "Caching (semantic and prompt caching), batching, model fallbacks",
+          "Token economics: cost per task, context budgets, graph-based context compression",
+          "Local and open models with Ollama / vLLM for privacy-sensitive clients",
+          "Monitoring drift, feedback loops and continuous improvement"
+        ],
+        "lab": "Deploy your agent with BYOK, rate limiting, caching and a cost dashboard.",
+        "breakIt": "Kill the primary LLM provider mid-demo and make the fallback work.",
+        "deliverable": "Production-ready deployment with a runbook"
+      },
+      {
+        "no": 12,
+        "title": "Capstone: Ship an Agentic AI Product",
+        "hours": 5,
+        "startFrom": "Past cohort capstones. Learners reverse-engineer what made the top ones win.",
+        "topics": [
+          "Problem discovery and AI-fit assessment (is an agent even needed?)",
+          "Architecture review and design defence",
+          "Build sprint with mentor checkpoints",
+          "Demo-day storytelling for recruiters and clients",
+          "Portfolio, GitHub and LinkedIn packaging for Agentic AI roles",
+          "Career roadmap: Agentic AI Engineer → Architect → Consultant"
+        ],
+        "lab": "Capstone build sprint with an industry panel review.",
+        "breakIt": "The panel changes one requirement live, as real clients do.",
+        "deliverable": "Deployed agentic product, architecture doc, demo video and LinkedIn launch post"
+      }
+    ],
+    "capstones": [
+      "AI Placement Officer: multi-agent screening, scheduling and feedback",
+      "Enterprise Policy Copilot on Azure AI Search with security trimming",
+      "Fintech KYC agent with maker–checker human-in-the-loop",
+      "AI Sales Development Rep: research → personalise → draft → approve",
+      "Hospital discharge-summary agent with guardrails and audit trail"
+    ],
+    "certification": "One Yoto Certified Agentic AI Developer: module labs, eval-gated capstone and live panel defence."
+  },
+  {
+    "slug": "forward-deployed-engineer-30hr",
+    "code": "YOTO-FDE-30",
+    "title": "Forward Deployed Engineer (FDE)",
+    "tagline": "Take a real problem. Decide if AI fits. Build it, deploy it, and explain it to the people who own the problem.",
+    "hours": 30,
+    "format": "6 modules × 5 hours · intensive · 40% of the grade is non-code (discovery, communication, judgement)",
+    "level": "Intermediate → Advanced",
+    "audience": "Developers, solution engineers, consultants and AI engineers who want client-facing AI delivery roles",
+    "prerequisites": "Python, APIs and basic LLM/RAG exposure (or the Agentic AI Developer program).",
+    "colors": ["#06B6D4", "#3B82F6"],
+    "hook": "The fastest-rising AI role in the world isn't just a coder. It is the engineer who can sit with a client on Monday and ship by Friday.",
+    "roles": ["Forward Deployed Engineer", "AI Solutions Engineer", "AI Deployment Strategist", "Customer AI Engineer"],
+    "outcomes": [
+      "Run a client discovery workshop and convert pain into a scoped AI use case",
+      "Decide whether AI fits, and choose the least-autonomous design that solves the problem",
+      "Prototype in 48 hours on the client's real data with evaluation from Day 1",
+      "Integrate with enterprise systems (APIs, SSO, data platforms) securely",
+      "Deploy, measure adoption and ROI, and hand over with a runbook",
+      "Communicate trade-offs to executives, engineers and end users"
+    ],
+    "tools": ["Python", "LangGraph", "RAG stack", "MCP", "FastAPI", "Docker", "Azure / AWS / GCP", "n8n", "LangSmith", "Claude Code", "Miro / whiteboarding"],
+    "modules": [
+      {
+        "no": 1,
+        "title": "The FDE Mindset & Client Discovery",
+        "hours": 5,
+        "startFrom": "A real failed AI project post-mortem. Learners reverse-engineer where discovery went wrong.",
+        "topics": [
+          "What FDEs do and why the role is rising: Palantir, OpenAI and Anthropic-style deployment",
+          "The Yoto Loop for clients: Learn · Build · Break · Fix · Explain",
+          "Stakeholder mapping: sponsor, owner, user, blocker",
+          "Discovery interviews, process shadowing and pain quantification",
+          "AI-fit assessment: when a rule, a script or a spreadsheet beats AI",
+          "Writing the one-page problem statement and success metrics"
+        ],
+        "lab": "Role-play discovery with a 'client' (a building-infrastructure firm) and produce a scoped brief.",
+        "breakIt": "The client gives contradictory requirements. Practise negotiating scope.",
+        "deliverable": "Signed-off problem statement and success metrics"
+      },
+      {
+        "no": 2,
+        "title": "Rapid Prototyping on Real Data",
+        "hours": 5,
+        "startFrom": "A 48-hour prototype that won a pilot. Learners trace every shortcut it took and why.",
+        "topics": [
+          "Data access reality: exports, APIs, PII, permissions",
+          "Choosing the stack fast: RAG vs agent vs workflow vs classical ML",
+          "Vibe-coding responsibly with Claude Code / Cursor (and where it breaks)",
+          "Thin-slice architecture: one user, one workflow, end to end",
+          "Evaluation from Day 1: golden questions from the client",
+          "Demo scripts that build trust without over-promising"
+        ],
+        "lab": "Build a working thin-slice prototype on a provided messy enterprise dataset.",
+        "breakIt": "Real data arrives with 30% missing fields. Adapt the prototype.",
+        "deliverable": "Live prototype plus an evaluation baseline"
+      },
+      {
+        "no": 3,
+        "title": "Enterprise Integration & Security",
+        "hours": 5,
+        "startFrom": "An agent wired into email, CRM and a ticketing system through MCP.",
+        "topics": [
+          "Integration patterns: REST, webhooks, event queues, MCP servers",
+          "Identity and access: SSO, RBAC, security trimming, least privilege",
+          "Data residency, PII handling, audit logging (DPDP Act awareness for India)",
+          "Human-in-the-loop as a control: maker–checker for regulated workflows",
+          "Cloud deployment choices: Azure AI Foundry, AWS Bedrock, GCP Vertex, on-prem / Ollama",
+          "Cost and token budgets per workflow"
+        ],
+        "lab": "Integrate the prototype with a mock CRM via MCP, with role-based access.",
+        "breakIt": "A junior user asks for executive-only data. Prove the system refuses.",
+        "deliverable": "Integration architecture and security checklist"
+      },
+      {
+        "no": 4,
+        "title": "Ship, Measure & Iterate in the Field",
+        "hours": 5,
+        "startFrom": "A dashboard of a deployed agent showing adoption, failures and cost per task.",
+        "topics": [
+          "Production hardening: retries, fallbacks, rate limits, timeouts",
+          "Observability and feedback loops with real users",
+          "Measuring adoption, time saved and ROI",
+          "Failure triage: retrieval failure vs reasoning failure vs data failure",
+          "Change management: training the client's team",
+          "Runbooks and handover documentation"
+        ],
+        "lab": "Run a simulated week-1 production incident and fix the root cause, not the symptom.",
+        "breakIt": "Usage drops 60% in week 2. Diagnose the human reason.",
+        "deliverable": "Incident report plus ROI one-pager"
+      },
+      {
+        "no": 5,
+        "title": "Communication, Storytelling & Executive Presence",
+        "hours": 5,
+        "startFrom": "Two demos of the same system, one that closes the deal and one that loses it.",
+        "topics": [
+          "Explaining AI trade-offs to CXOs, engineers and end users",
+          "Architecture diagrams that non-engineers understand",
+          "Writing proposals, SOWs and pilot-to-production plans",
+          "Handling objections: hallucination, cost, job loss, security",
+          "Pricing and scoping AI engagements",
+          "Building your personal brand as an FDE (LinkedIn, portfolio)"
+        ],
+        "lab": "Present your prototype to a mock board of directors (aged 45–55, first AI exposure).",
+        "breakIt": "The CFO asks 'What if it's wrong?' Answer in 30 seconds.",
+        "deliverable": "Executive deck plus a recorded 5-minute pitch"
+      },
+      {
+        "no": 6,
+        "title": "FDE Capstone: Client Engagement Simulation",
+        "hours": 5,
+        "startFrom": "A complete engagement artefact pack from a past simulation, reverse-engineered as a template.",
+        "topics": [
+          "End-to-end simulated engagement: discovery → prototype → integrate → present",
+          "Panel review by engineers and business evaluators",
+          "Weighted rubric: 60% technical, 40% non-code (discovery, judgement, communication)",
+          "Portfolio case-study write-up",
+          "FDE interview preparation: system design plus client scenarios",
+          "90-day FDE career plan"
+        ],
+        "lab": "Full engagement simulation in teams, with one industry brief per team.",
+        "breakIt": "Mid-capstone, the 'client' changes priorities.",
+        "deliverable": "Engagement pack, deployed demo and case study"
+      }
+    ],
+    "capstones": [
+      "Building-infrastructure firm: AI maintenance-ticket triage agent",
+      "Manufacturing (auto components): supply-chain exception agent",
+      "HR shared services: policy copilot with HITL escalation"
+    ],
+    "certification": "One Yoto Certified Forward Deployed Engineer: weighted rubric (40% non-code) and panel-reviewed engagement simulation."
+  },
+  {
+    "slug": "ai-solutions-architect-40hr",
+    "code": "YOTO-ARCH-40",
+    "title": "AI Solutions & Agent Architect",
+    "tagline": "Design AI systems that survive production, audits and the next model release.",
+    "hours": 40,
+    "format": "8 modules × 5 hours · architecture labs plus design reviews",
+    "level": "Advanced",
+    "audience": "Senior engineers, tech leads, architects, CTOs and pre-sales solution architects",
+    "prerequisites": "5+ years of software experience; familiarity with cloud and APIs.",
+    "colors": ["#10B981", "#06B6D4"],
+    "hook": "Every company has an AI demo. Very few have an AI architecture. This is where architects are made.",
+    "roles": ["AI Solutions Architect", "Agent Architect", "Head of AI Engineering", "AI Pre-sales Architect"],
+    "outcomes": [
+      "Produce reference architectures for RAG, agents and multi-agent systems",
+      "Make defensible build-vs-buy, model and framework decisions",
+      "Design for security, compliance, cost and scale from Day 0",
+      "Lead architecture reviews and AI governance boards"
+    ],
+    "tools": ["LangGraph", "Azure AI Foundry", "AWS Bedrock", "Vertex AI", "Azure AI Search", "Kubernetes", "MCP", "A2A", "Graphify", "LangSmith"],
+    "modules": [
+      { "no": 1, "title": "AI Architecture Foundations", "hours": 5, "startFrom": "Reverse-engineer the public architecture of a famous AI product.", "topics": ["Reference architectures: chatbot, RAG, agent, multi-agent", "Architecture decision records for AI", "Non-functional requirements: latency, cost, accuracy, safety", "The autonomy ladder and its risk profile"], "lab": "Draw and defend a reference architecture for a bank's AI assistant.", "breakIt": "Double the traffic and halve the budget.", "deliverable": "ADR pack" },
+      { "no": 2, "title": "Model Strategy & LLM Gateway Design", "hours": 5, "startFrom": "A multi-model gateway routing across five providers.", "topics": ["Model portfolio strategy", "Gateways, routing, fallbacks, caching", "Fine-tuning vs RAG vs prompting decision tree", "Open vs closed models and sovereignty (India context)"], "lab": "Design an LLM gateway with cost-aware routing.", "breakIt": "The primary provider deprecates a model overnight.", "deliverable": "Model strategy document" },
+      { "no": 3, "title": "Knowledge Architecture: RAG, GraphRAG & Context", "hours": 5, "startFrom": "Graphify-built knowledge graph vs flat vector index on the same corpus.", "topics": ["Vector, keyword, hybrid and graph retrieval", "Knowledge graphs and Graphify for code and docs", "Context engineering and token budgets", "Freshness, ACLs and multi-tenant indexes"], "lab": "Measure token savings of graph-scoped context vs full context.", "breakIt": "Retrieve across tenants and close the leak.", "deliverable": "Knowledge architecture blueprint" },
+      { "no": 4, "title": "Agent & Multi-Agent Architecture", "hours": 5, "startFrom": "A production multi-agent trace with 40 steps.", "topics": ["Orchestration patterns and state design", "Tool and permission boundaries", "MCP / A2A interoperability", "Durable execution, retries, idempotency"], "lab": "Architect a supervisor-plus-specialists system with HITL checkpoints.", "breakIt": "An agent calls a payment tool twice.", "deliverable": "Agent system design" },
+      { "no": 5, "title": "Security, Privacy & Governance", "hours": 5, "startFrom": "A real prompt-injection incident timeline.", "topics": ["OWASP LLM Top 10 and threat modelling", "PII, DPDP Act, data residency", "Guardrails, policy engines, audit", "AI governance boards and model risk management"], "lab": "Threat-model your Module 4 design.", "breakIt": "Indirect injection via an uploaded PDF.", "deliverable": "Threat model plus governance checklist" },
+      { "no": 6, "title": "Evaluation & Quality Engineering", "hours": 5, "startFrom": "An eval dashboard that blocked a bad release.", "topics": ["Offline and online evals", "LLM-as-judge calibration", "Quality gates in CI/CD", "Human feedback loops"], "lab": "Design an eval strategy for a regulated use case.", "breakIt": "The judge model is biased toward long answers.", "deliverable": "Eval strategy" },
+      { "no": 7, "title": "Scale, Cost & LLMOps Architecture", "hours": 5, "startFrom": "A cloud bill that tripled in a month.", "topics": ["Token economics and FinOps for AI", "Caching layers and batching", "Self-hosting with vLLM / Ollama", "Observability architecture"], "lab": "Cut the cost of a reference system by 60% without quality loss.", "breakIt": "A traffic spike during a product launch.", "deliverable": "Cost model" },
+      { "no": 8, "title": "Architecture Review Board Capstone", "hours": 5, "startFrom": "Past winning architecture reviews.", "topics": ["Presenting to CXOs", "Roadmaps: pilot → scale", "Vendor evaluation", "Leading AI platform teams"], "lab": "Defend a full enterprise AI architecture to a review board.", "breakIt": "Live challenge questions from the panel.", "deliverable": "Board-ready architecture pack" }
+    ],
+    "capstones": ["Enterprise AI platform for a 5,000-employee IT services firm", "Sovereign on-prem copilot for a manufacturing group"],
+    "certification": "One Yoto Certified AI Solutions Architect"
+  },
+  {
+    "slug": "llmops-mlops-engineer-40hr",
+    "code": "YOTO-OPS-40",
+    "title": "MLOps & LLMOps Engineer",
+    "tagline": "Models don't fail in notebooks. They fail in production. Learn to keep them alive.",
+    "hours": 40,
+    "format": "8 modules × 5 hours · pipeline-first labs",
+    "level": "Intermediate → Advanced",
+    "audience": "DevOps engineers, data engineers, ML engineers and platform teams",
+    "prerequisites": "Python, Git, basic Docker and ML basics.",
+    "colors": ["#F59E0B", "#EF4444"],
+    "hook": "Every company that trains a model needs someone who can version, deploy, monitor and roll it back. Few people can.",
+    "roles": ["MLOps Engineer", "LLMOps Engineer", "ML Platform Engineer", "AI Reliability Engineer"],
+    "outcomes": ["Version data, models and prompts", "Build CI/CD for ML and LLM apps", "Deploy and scale model serving", "Monitor drift, quality and cost"],
+    "tools": ["Git", "DVC", "MLflow", "Docker", "Kubernetes", "GitHub Actions", "FastAPI", "vLLM", "Ollama", "Prometheus", "Grafana", "LangSmith", "Langfuse"],
+    "modules": [
+      { "no": 1, "title": "The ML Lifecycle & MLOps Maturity", "hours": 5, "startFrom": "A broken production model. Reverse-engineer how it got there.", "topics": ["MLOps maturity levels", "Reproducibility", "Experiment tracking with MLflow", "Project templates"], "lab": "Track 10 experiments in MLflow.", "breakIt": "Reproduce a model without a pinned environment.", "deliverable": "Reproducible project template" },
+      { "no": 2, "title": "Data & Model Versioning", "hours": 5, "startFrom": "A model registry with three versions in production.", "topics": ["DVC", "Feature stores", "Model registry", "Lineage"], "lab": "Version data plus model and roll back.", "breakIt": "Silent schema change upstream.", "deliverable": "Versioned pipeline" },
+      { "no": 3, "title": "Packaging & Serving", "hours": 5, "startFrom": "A containerised model API serving 1,000 requests per second.", "topics": ["Docker", "FastAPI / BentoML", "Batch vs real-time", "GPU serving with vLLM"], "lab": "Containerise and serve a model.", "breakIt": "A memory leak under load.", "deliverable": "Serving container" },
+      { "no": 4, "title": "CI/CD/CT for ML", "hours": 5, "startFrom": "A pipeline that retrains on new data automatically.", "topics": ["GitHub Actions", "Testing ML code", "Continuous training", "Approval gates"], "lab": "Build an end-to-end CI/CD pipeline.", "breakIt": "A bad model passes unit tests.", "deliverable": "CI/CD pipeline" },
+      { "no": 5, "title": "Kubernetes & Scaling", "hours": 5, "startFrom": "An autoscaling model deployment.", "topics": ["K8s basics", "KServe / Seldon overview", "Autoscaling", "Canary and shadow deploys"], "lab": "Canary-deploy model v2.", "breakIt": "Canary shows worse latency.", "deliverable": "K8s manifests" },
+      { "no": 6, "title": "Monitoring, Drift & Observability", "hours": 5, "startFrom": "A Grafana dashboard catching drift.", "topics": ["Data and concept drift", "Prometheus / Grafana", "Alerting", "Feedback loops"], "lab": "Detect and alert on drift.", "breakIt": "Seasonal drift vs real drift.", "deliverable": "Monitoring dashboard" },
+      { "no": 7, "title": "LLMOps: Prompts, RAG & Agents in Production", "hours": 5, "startFrom": "A LangSmith trace of a costly agent.", "topics": ["Prompt versioning and evals", "RAG index pipelines", "Token cost monitoring and context compression", "Guardrails in production"], "lab": "Add an eval gate plus cost dashboard to an LLM app.", "breakIt": "Prompt change regresses quality.", "deliverable": "LLMOps pipeline" },
+      { "no": 8, "title": "Capstone: Production Platform", "hours": 5, "startFrom": "Reference MLOps platform diagrams.", "topics": ["Platform design", "Runbooks", "Incident response", "Career path"], "lab": "Ship an end-to-end ML/LLM platform.", "breakIt": "Live incident drill.", "deliverable": "Platform plus runbook" }
+    ],
+    "capstones": ["Fraud model with continuous training", "RAG platform with eval-gated releases"],
+    "certification": "One Yoto Certified MLOps & LLMOps Engineer"
+  },
+  {
+    "slug": "ai-product-leadership-20hr",
+    "code": "YOTO-LEAD-20",
+    "title": "AI Product Manager & AI Leadership",
+    "tagline": "Lead AI products and AI transformation without writing code, but with an engineer's judgement.",
+    "hours": 20,
+    "format": "4 modules × 5 hours · case-based · no coding required",
+    "level": "All levels (business and tech leaders)",
+    "audience": "Product managers, CXOs, founders, L&D heads, consultants and directors",
+    "prerequisites": "None. Curiosity and a real business problem.",
+    "colors": ["#8B5CF6", "#3B82F6"],
+    "hook": "AI PMs and AI consultants are among the best-paid AI roles in India, and they need judgement more than code.",
+    "roles": ["AI Product Manager", "AI Consultant", "AI Transformation Lead", "Chief AI Officer (track)"],
+    "outcomes": ["Identify and prioritise AI use cases by ROI", "Write AI PRDs with eval criteria", "Manage AI risk, ethics and change", "Build an AI roadmap for your organisation"],
+    "tools": ["ChatGPT / Claude / Gemini", "No-code agent builders", "n8n", "Lovable / Bolt", "Miro"],
+    "modules": [
+      { "no": 1, "title": "AI Literacy for Leaders", "hours": 5, "startFrom": "Live boardroom demo: an AI agent doing a day of work.", "topics": ["What AI can and cannot do", "GenAI vs agents", "Myths and realities", "Industry case studies"], "lab": "Map AI opportunities in your function.", "breakIt": "Spot the hallucination in a confident AI report.", "deliverable": "Opportunity map" },
+      { "no": 2, "title": "AI Product Management", "hours": 5, "startFrom": "A successful AI product's PRD, reverse-engineered.", "topics": ["AI PRDs and success metrics", "Evals as acceptance criteria", "Build vs buy", "Pricing AI products"], "lab": "Write a PRD for an AI feature.", "breakIt": "Engineering says 85% accuracy. Is that enough?", "deliverable": "AI PRD" },
+      { "no": 3, "title": "AI Strategy, Risk & Governance", "hours": 5, "startFrom": "A failed enterprise AI rollout.", "topics": ["AI strategy frameworks", "Responsible AI", "DPDP and regulation", "Change management"], "lab": "Build an AI risk register.", "breakIt": "An employee leaks data into a public chatbot.", "deliverable": "Governance policy draft" },
+      { "no": 4, "title": "Your 90-Day AI Transformation Plan", "hours": 5, "startFrom": "A real 90-day AI rollout plan.", "topics": ["Pilot selection", "Team and skills plan", "Vendor and partner selection", "Measuring ROI"], "lab": "Prototype one AI workflow with no-code tools.", "breakIt": "Budget is cut by 50%.", "deliverable": "90-day roadmap" }
+    ],
+    "capstones": ["Department-level AI transformation roadmap"],
+    "certification": "One Yoto Certified AI Product & Transformation Leader"
+  },
+  {
+    "slug": "ai-trainer-faculty-fdp-30hr",
+    "code": "YOTO-FDP-30",
+    "title": "AI Train-the-Trainer & Faculty Development (FDP)",
+    "tagline": "Teach AI the way industry builds it, with the reverse-engineering method.",
+    "hours": 30,
+    "format": "6 modules × 5 hours · FDP / corporate L&D · AICTE-style FDP friendly",
+    "level": "Educators & trainers",
+    "audience": "Engineering faculty, corporate trainers, L&D teams and PhD scholars",
+    "prerequisites": "Teaching experience; basic Python preferred.",
+    "colors": ["#EC4899", "#F59E0B"],
+    "hook": "1,000+ educators have already learned this method. Your students deserve teachers who build.",
+    "roles": ["AI Trainer", "AI Faculty", "Corporate L&D AI Lead", "AI Curriculum Designer"],
+    "outcomes": ["Teach AI/ML/GenAI/Agentic AI hands-on", "Design reverse-engineering lesson plans", "Build labs, rubrics and capstones", "Align curriculum with industry hiring"],
+    "tools": ["Google Colab", "LangChain", "LangGraph", "Gradio", "GitHub Classroom", "Claude / ChatGPT for teaching"],
+    "modules": [
+      { "no": 1, "title": "The Reverse-Engineering Pedagogy", "hours": 5, "startFrom": "A live demo class taught build-first.", "topics": ["Build → Break Down → Rebuild → Extend & Break", "Bloom's taxonomy climbed in reverse", "Misconception-driven teaching", "The Yoto Loop"], "lab": "Convert one theory lecture into a build-first lesson.", "breakIt": "Teach a topic with zero slides.", "deliverable": "Lesson plan" },
+      { "no": 2, "title": "Teaching ML & DL Hands-On", "hours": 5, "startFrom": "A ready-to-teach Colab lab pack.", "topics": ["Lab design", "Dataset selection", "Scaffolded notebooks", "Common student errors"], "lab": "Build a 2-hour ML lab.", "breakIt": "Students' code fails in 10 ways. Prepare the diagnostic guide.", "deliverable": "Lab pack" },
+      { "no": 3, "title": "Teaching GenAI, RAG & Agents", "hours": 5, "startFrom": "A classroom RAG chatbot over the syllabus.", "topics": ["Prompt engineering labs", "RAG in 90 minutes", "LangGraph agents for beginners", "Safe use of AI in classrooms"], "lab": "Build a course-assistant agent.", "breakIt": "Students use AI to cheat. Redesign the assessment.", "deliverable": "GenAI lab module" },
+      { "no": 4, "title": "Assessment, Capstones & Rubrics", "hours": 5, "startFrom": "Industry-panel capstone rubrics.", "topics": ["Capstone design", "Weighted rubrics", "Viva and panel defence", "AI-resistant assessment"], "lab": "Design a capstone plus rubric.", "breakIt": "Two teams submit identical projects.", "deliverable": "Assessment kit" },
+      { "no": 5, "title": "Industry Alignment & Placement", "hours": 5, "startFrom": "Hiring data for AI roles in South India.", "topics": ["Role-to-skill mapping", "Portfolio-driven placement", "Industry MoUs", "Internships"], "lab": "Map your syllabus to three AI job roles.", "breakIt": "A recruiter rejects a 9-CGPA student.", "deliverable": "Industry alignment map" },
+      { "no": 6, "title": "Delivery Mastery & Micro-Teaching", "hours": 5, "startFrom": "Recorded sessions of a master trainer.", "topics": ["Storytelling for technical concepts", "Live coding without fear", "Managing mixed-level cohorts", "Bilingual (Tamil–English) explanation techniques"], "lab": "Deliver a 15-minute micro-teaching session.", "breakIt": "The demo crashes live. Recover.", "deliverable": "Recorded micro-teach plus feedback" }
+    ],
+    "capstones": ["Full 5-day AI workshop plan for your institution"],
+    "certification": "One Yoto Certified AI Trainer (Reverse-Engineering Method)"
+  },
+  {
+    "slug": "ai-employee-intensive-16hr",
+    "code": "YOTO-AIEMP-16",
+    "title": "AI Employee Intensive (GenAI for Professionals)",
+    "tagline": "Build your own AI team. No code. Real work done by Monday.",
+    "hours": 16,
+    "format": "2 days × 8 hours or 4 evenings × 4 hours",
+    "level": "Beginner",
+    "audience": "Entrepreneurs, consultants, freelancers, managers and job-seekers from any background",
+    "prerequisites": "None.",
+    "colors": ["#22C55E", "#EAB308"],
+    "hook": "You don't need to code to have an AI team. You need to know how to brief one.",
+    "roles": ["AI-Augmented Professional", "AI Automation Specialist", "AI Operations Associate"],
+    "outcomes": ["Use ChatGPT, Claude and Gemini like a pro", "Build no-code agents and automations", "Create content, research and reports 5× faster", "Automate one real workflow end to end"],
+    "tools": ["ChatGPT", "Claude", "Gemini", "Perplexity", "NotebookLM", "n8n", "Zapier", "Lovable", "Canva AI"],
+    "modules": [
+      { "no": 1, "title": "Prompting Like a Manager", "hours": 4, "startFrom": "A perfect AI-written proposal. Reverse-engineer the brief.", "topics": ["Role, context, task, format", "Personalisation to reduce hallucination", "Research with citations", "Custom GPTs / Projects / Gems"], "lab": "Build your personal AI assistant.", "breakIt": "Ask for facts it doesn't know.", "deliverable": "Personal prompt library" },
+      { "no": 2, "title": "Your AI Content & Research Team", "hours": 4, "startFrom": "A week of LinkedIn content made in 30 minutes.", "topics": ["Content workflows", "Image and video AI", "NotebookLM research", "Brand voice"], "lab": "Create a week of content.", "breakIt": "Generic AI voice. Fix it.", "deliverable": "Content calendar" },
+      { "no": 3, "title": "No-Code Agents & Automation", "hours": 4, "startFrom": "An n8n workflow that answers leads automatically.", "topics": ["n8n / Zapier basics", "AI agents without code", "Email, sheets and CRM automation", "Human approval steps"], "lab": "Automate a lead-response workflow.", "breakIt": "Automation emails the wrong person. Add guardrails.", "deliverable": "Live automation" },
+      { "no": 4, "title": "Build & Launch an AI-Powered Micro-Product", "hours": 4, "startFrom": "An app built with Lovable in one hour.", "topics": ["AI app builders", "Landing pages", "Monetisation", "Next steps to Agentic AI"], "lab": "Launch a micro-product.", "breakIt": "First user feedback is brutal.", "deliverable": "Launched micro-product" }
+    ],
+    "capstones": ["Your AI team doing one real business process"],
+    "certification": "One Yoto AI Employee Intensive Certificate"
+  }
+]

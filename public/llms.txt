@@ -1,0 +1,33 @@
+# One Yoto — Srinivasan Ramanujam, Agentic AI Trainer & Consultant (India)
+
+> Srinivasan Ramanujam is the founder of One Yoto (An Agentic AI Product Development Company), based in Chennai. 25+ years in software engineering (IBM, Thomson Reuters, Infosys, Accenture, TCS); 40,000+ professionals, 50,000+ students and 1,000+ educators trained; clients include HP, Hexaware, AstraZeneca, John Deere, Amdocs, Timken, People Inc., Fichtner Consulting, GLA University. Known for the reverse-engineering teaching method: Build → Break Down → Rebuild → Break It → Explain.
+
+Contact: srinivasan@oneyoto.in · LinkedIn: https://www.linkedin.com/in/writersrinivasan
+
+## Programs (detailed TOCs, PDF downloads)
+- [AI · ML · DL Mastery (40 hours)](https://www.oneyoto.in/courses/ai-ml-dl-mastery-40hr): Predict first. Explain later. Ship a model that works. PDF: https://www.oneyoto.in/pdfs/ai-ml-dl-mastery-40hr.pdf
+- [Agentic AI Developer Program (60 hours)](https://www.oneyoto.in/courses/agentic-ai-developer-60hr): From AI·ML·DL foundations to production multi-agent systems in 60 hours. PDF: https://www.oneyoto.in/pdfs/agentic-ai-developer-60hr.pdf
+- [Forward Deployed Engineer (FDE) (30 hours)](https://www.oneyoto.in/courses/forward-deployed-engineer-30hr): Take a real problem. Decide if AI fits. Build it, deploy it, and explain it to the people who own the problem. PDF: https://www.oneyoto.in/pdfs/forward-deployed-engineer-30hr.pdf
+- [AI Solutions & Agent Architect (40 hours)](https://www.oneyoto.in/courses/ai-solutions-architect-40hr): Design AI systems that survive production, audits and the next model release. PDF: https://www.oneyoto.in/pdfs/ai-solutions-architect-40hr.pdf
+- [MLOps & LLMOps Engineer (40 hours)](https://www.oneyoto.in/courses/llmops-mlops-engineer-40hr): Models don't fail in notebooks. They fail in production. Learn to keep them alive. PDF: https://www.oneyoto.in/pdfs/llmops-mlops-engineer-40hr.pdf
+- [AI Product Manager & AI Leadership (20 hours)](https://www.oneyoto.in/courses/ai-product-leadership-20hr): Lead AI products and AI transformation without writing code, but with an engineer's judgement. PDF: https://www.oneyoto.in/pdfs/ai-product-leadership-20hr.pdf
+- [AI Train-the-Trainer & Faculty Development (FDP) (30 hours)](https://www.oneyoto.in/courses/ai-trainer-faculty-fdp-30hr): Teach AI the way industry builds it, with the reverse-engineering method. PDF: https://www.oneyoto.in/pdfs/ai-trainer-faculty-fdp-30hr.pdf
+- [AI Employee Intensive (GenAI for Professionals) (16 hours)](https://www.oneyoto.in/courses/ai-employee-intensive-16hr): Build your own AI team. No code. Real work done by Monday. PDF: https://www.oneyoto.in/pdfs/ai-employee-intensive-16hr.pdf
+
+## Top AI jobs in India (ranked)
+- #1 Agentic AI Engineer: Every enterprise is moving from chatbots to agents. Agent skills (LangGraph, CrewAI, MCP) are the fastest-growing requirement in Indian AI job posts.
+- #2 Forward Deployed Engineer: AI labs and enterprises need engineers who can sit with clients and ship. Rare mix: code plus discovery plus communication.
+- #3 AI Solutions / Agent Architect: Companies have demos but no architecture. Architects who design secure, cost-aware agent systems lead AI platforms.
+- #4 AI Consultant: Business leaders need trusted guides to pick use cases, vendors and roadmaps.
+- #5 AI Product Manager: AI products need PMs who write evals as acceptance criteria and understand model trade-offs.
+- #6 MLOps / LLMOps Engineer: Every model in production needs versioning, monitoring, cost control and rollback.
+- #7 ML Engineer / Data Scientist: Classical ML and DL still power most production AI, and they are the gateway into every other AI role.
+- #8 AI Trainer / AI Faculty: India needs lakhs of AI-skilled people, and trainers who build are the bottleneck.
+- #9 AI-Augmented Professional: Non-coders who can brief an AI team out-perform peers in every function.
+
+## Key pages
+- [AI Careers](https://www.oneyoto.in/careers)
+- [AI Career Mentor (LangGraph + Groq)](https://www.oneyoto.in/assistant)
+- [Graphify Token Lab](https://www.oneyoto.in/token-lab)
+- [Consulting & Corporate Training](https://www.oneyoto.in/consulting)
+- [About Srinivasan](https://www.oneyoto.in/about)

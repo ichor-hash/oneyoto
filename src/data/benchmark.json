@@ -1,0 +1,276 @@
+{
+  "generatedAt": "2026-12-19T07:09:25.008Z",
+  "tokenizer": "cl100k_base (js-tiktoken); Groq reports exact per-model counts live in the assistant",
+  "pricing": {
+    "usdPerMillionInput": 0.59,
+    "usdInr": 85,
+    "note": "Illustrative list price for Llama-3.3-70B on Groq; verify current pricing."
+  },
+  "graph": {
+    "source": "Graphify (graphifyy) · `graphify update content/corpus` · AST/markdown extraction, 0 LLM tokens",
+    "graphNodes": 173,
+    "graphEdges": 184,
+    "sectionNodes": 160,
+    "indexEdges": 433,
+    "anchorEdges": 286,
+    "communities": 14,
+    "builtAt": "2026-12-19T07:08:50.177Z"
+  },
+  "assistant": {
+    "corpusFiles": 13,
+    "fullContextTokens": 21425,
+    "questions": [
+      {
+        "question": "What is covered in the 40 hour AI ML DL course?",
+        "normalTokens": 21608,
+        "graphifyTokens": 1128,
+        "graphifyCliTokens": 2658,
+        "savedPct": 94.8,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Machine Learning",
+          "Deep Learning",
+          "AI · ML · DL Mastery (40 hours)",
+          "AI · ML · DL Mastery Module 5: Deep Learning Foundations with PyTorch",
+          "AI · ML · DL Mastery Module 3: Classical Machine Learning That Ships",
+          "AI · ML · DL Mastery Learning Outcomes"
+        ]
+      },
+      {
+        "question": "Give me the module list of the Agentic AI Developer 60 hour program",
+        "normalTokens": 21610,
+        "graphifyTokens": 1176,
+        "graphifyCliTokens": 1673,
+        "savedPct": 94.6,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Agentic AI Developer Program (60 hours)",
+          "Agentic AI",
+          "Agentic AI Developer Program Certification",
+          "Agentic AI Developer Program Module 12: Capstone: Ship an Agentic AI Product",
+          "Agentic AI Developer Program Overview",
+          "Agentic AI Developer Program Learning Outcomes"
+        ]
+      },
+      {
+        "question": "What does the Forward Deployed Engineer course teach about client discovery?",
+        "normalTokens": 21608,
+        "graphifyTokens": 1189,
+        "graphifyCliTokens": 1790,
+        "savedPct": 94.5,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Forward Deployed Engineer (FDE) (30 hours)",
+          "Client Discovery",
+          "Forward Deployed Engineer (FDE) Module 1: The FDE Mindset & Client Discovery",
+          "Forward Deployed Engineer (FDE) Module 6: FDE Capstone: Client Engagement Simulation",
+          "AI Role #2: Forward Deployed Engineer",
+          "Evaluation"
+        ]
+      },
+      {
+        "question": "Which AI job is at the top in India right now?",
+        "normalTokens": 21607,
+        "graphifyTokens": 826,
+        "graphifyCliTokens": 1398,
+        "savedPct": 96.2,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Top AI Jobs in India 2026-2027",
+          "AI Role #1: Agentic AI Engineer",
+          "AI Job Market Signals",
+          "AI Role #8: AI Trainer / AI Faculty",
+          "AI Role #7: ML Engineer / Data Scientist",
+          "AI Role #9: AI-Augmented Professional"
+        ]
+      },
+      {
+        "question": "Who is Srinivasan Ramanujam and which companies has he trained?",
+        "normalTokens": 21612,
+        "graphifyTokens": 923,
+        "graphifyCliTokens": 1326,
+        "savedPct": 95.7,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Organisations and Clients Trained",
+          "Srinivasan Ramanujam",
+          "AI Train-the-Trainer & Faculty Development (FDP) Overview",
+          "AI Train-the-Trainer & Faculty Development (FDP) (30 hours)",
+          "Trainer Achievements and Stats",
+          "Published Books"
+        ]
+      },
+      {
+        "question": "How do I contact the trainer?",
+        "normalTokens": 21602,
+        "graphifyTokens": 1048,
+        "graphifyCliTokens": 790,
+        "savedPct": 95.1,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Contact and Booking",
+          "AI Train-the-Trainer & Faculty Development (FDP) (30 hours)",
+          "AI Train-the-Trainer & Faculty Development (FDP) Module 6: Delivery Mastery & Micro-Teaching",
+          "Srinivasan Ramanujam",
+          "AI Train-the-Trainer & Faculty Development (FDP) Module 2: Teaching ML & DL Hands-On",
+          "AI Train-the-Trainer & Faculty Development (FDP) Module 3: Teaching GenAI, RAG & Agents"
+        ]
+      },
+      {
+        "question": "What is the reverse engineering teaching method?",
+        "normalTokens": 21603,
+        "graphifyTokens": 1257,
+        "graphifyCliTokens": 946,
+        "savedPct": 94.2,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Teaching Methodology: Reverse Engineering",
+          "AI Train-the-Trainer & Faculty Development (FDP) Overview",
+          "AI · ML · DL Mastery Overview",
+          "AI Solutions & Agent Architect Overview",
+          "AI Train-the-Trainer & Faculty Development (FDP) Module 1: The Reverse-Engineering Pedagogy",
+          "Frequently Asked Questions"
+        ]
+      },
+      {
+        "question": "Which course should a fresher take first?",
+        "normalTokens": 21604,
+        "graphifyTokens": 1168,
+        "graphifyCliTokens": 941,
+        "savedPct": 94.6,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "FAQ: Which Course Should I Take First",
+          "AI · ML · DL Mastery Module 2: Data First: Wrangling, EDA & Feature Engineering",
+          "Frequently Asked Questions",
+          "AI · ML · DL Mastery (40 hours)",
+          "AI · ML · DL Mastery Module 8: From Model to Product + Capstone",
+          "AI · ML · DL Mastery Module 3: Classical Machine Learning That Ships"
+        ]
+      },
+      {
+        "question": "Do you offer faculty development programs for colleges?",
+        "normalTokens": 21604,
+        "graphifyTokens": 835,
+        "graphifyCliTokens": 1558,
+        "savedPct": 96.1,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "AI Train-the-Trainer & Faculty Development (FDP) (30 hours)",
+          "AI Train-the-Trainer & Faculty Development (FDP) Certification",
+          "AI Train-the-Trainer & Faculty Development (FDP) Capstone Projects",
+          "AI Train-the-Trainer & Faculty Development (FDP) Overview",
+          "AI Train-the-Trainer & Faculty Development (FDP) Learning Outcomes",
+          "AI Train-the-Trainer & Faculty Development (FDP) Module 4: Assessment, Capstones & Rubrics"
+        ]
+      },
+      {
+        "question": "What consulting services does One Yoto provide?",
+        "normalTokens": 21604,
+        "graphifyTokens": 1024,
+        "graphifyCliTokens": 1171,
+        "savedPct": 95.3,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "One Yoto Website (www.oneyoto.in)",
+          "Consulting Services by One Yoto",
+          "One Yoto Digital Growth Services",
+          "One Yoto Services",
+          "One Yoto Site Footer",
+          "Srinivasan Ramanujam"
+        ]
+      },
+      {
+        "question": "What capstone projects are in the FDE course?",
+        "normalTokens": 21606,
+        "graphifyTokens": 731,
+        "graphifyCliTokens": 776,
+        "savedPct": 96.6,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "Forward Deployed Engineer (FDE) (30 hours)",
+          "Forward Deployed Engineer (FDE) Capstone Projects",
+          "Forward Deployed Engineer (FDE) Module 6: FDE Capstone: Client Engagement Simulation",
+          "Forward Deployed Engineer (FDE) Certification",
+          "AI Product Manager & AI Leadership Capstone Projects",
+          "AI Employee Intensive (GenAI for Professionals) Capstone Projects"
+        ]
+      },
+      {
+        "question": "How does RAG appear across the courses?",
+        "normalTokens": 21604,
+        "graphifyTokens": 1274,
+        "graphifyCliTokens": 658,
+        "savedPct": 94.1,
+        "factCoverageNormal": 1,
+        "factCoverageGraphify": 1,
+        "sections": [
+          "RAG",
+          "AI Solutions & Agent Architect Module 3: Knowledge Architecture: RAG, GraphRAG & Context",
+          "AI Train-the-Trainer & Faculty Development (FDP) Module 3: Teaching GenAI, RAG & Agents",
+          "MLOps & LLMOps Engineer Module 7: LLMOps: Prompts, RAG & Agents in Production",
+          "FAQ: Which Course Should I Take First",
+          "Token Optimisation"
+        ]
+      }
+    ],
+    "avgNormal": 21606,
+    "avgGraphify": 1048,
+    "avgGraphifyCli": 1307,
+    "reductionX": 20.6,
+    "savedPct": 95.1,
+    "factCoverageNormal": 100,
+    "factCoverageGraphify": 100,
+    "monthly10k": {
+      "normal": {
+        "usd": 127.48,
+        "inr": 10835
+      },
+      "graphify": {
+        "usd": 6.18,
+        "inr": 526
+      }
+    }
+  },
+  "codebase": {
+    "files": 35,
+    "graphNodes": 238,
+    "graphEdges": 330,
+    "fullReadTokens": 42850,
+    "graphReportTokens": 1279,
+    "questions": [
+      {
+        "question": "how does the chat route call the langgraph agent",
+        "normalTokens": 42850,
+        "graphifyTokens": 143
+      },
+      {
+        "question": "where are tokens counted",
+        "normalTokens": 42850,
+        "graphifyTokens": 243
+      },
+      {
+        "question": "how are leads and referral codes saved",
+        "normalTokens": 42850,
+        "graphifyTokens": 1191
+      },
+      {
+        "question": "how is the graph retriever scoring nodes",
+        "normalTokens": 42850,
+        "graphifyTokens": 762
+      }
+    ],
+    "avgGraphify": 585
+  }
+}

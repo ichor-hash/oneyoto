@@ -1,0 +1,75 @@
+{
+  "sources": [
+    { "label": "Naukri — AI jobs career guide", "url": "https://www.naukri.com/career-advice/ai-jobs-career-guide-india" },
+    { "label": "upGrad — AI career opportunities 2026", "url": "https://www.upgrad.com/blog/career-opportunities-in-artificial-intelligence/" },
+    { "label": "IIT Kharagpur Online — AI jobs in India", "url": "https://online.iitkgp.ac.in/blog/ai-jobs-in-india" },
+    { "label": "Gradright — AI jobs in India", "url": "https://gradright.com/ai-jobs-in-india/" },
+    { "label": "Business Today — AI/ML salaries 2026", "url": "https://www.businesstoday.in/latest/trends/story/from-rs-5-lpa-to-rs-45-lpa-how-indias-ai-ml-salaries-are-set-to-surge-by-2026-510353-2026-01-11" }
+  ],
+  "signals": [
+    { "value": "300%+", "label": "growth in Indian job posts asking for LangChain, CrewAI or AI-agent skills (Jan 2025 → Mar 2026)" },
+    { "value": "50,000+", "label": "specialised Agentic AI professionals India is projected to need by 2027 (NASSCOM)" },
+    { "value": "~32%", "label": "reported growth in AI hiring in 2026 while traditional IT hiring slowed" },
+    { "value": "₹4–45 LPA", "label": "indicative AI/ML salary spread in India, from fresher to senior specialist" }
+  ],
+  "roles": [
+    { "rank": 1, "title": "Agentic AI Engineer", "badge": "🔥 #1 in demand", "pay": "₹12–40 LPA (indicative)", "why": "Every enterprise is moving from chatbots to agents. Agent skills (LangGraph, CrewAI, MCP) are the fastest-growing requirement in Indian AI job posts.", "skills": ["LangGraph", "RAG", "MCP", "Evals", "Python"], "courses": ["agentic-ai-developer-60hr", "ai-ml-dl-mastery-40hr"], "color": "#7C3AED" },
+    { "rank": 2, "title": "Forward Deployed Engineer", "badge": "🚀 Fastest-rising role", "pay": "Premium over AI Engineer (indicative)", "why": "AI labs and enterprises need engineers who can sit with clients and ship. Rare mix: code plus discovery plus communication.", "skills": ["Discovery", "Prototyping", "Integration", "Storytelling"], "courses": ["forward-deployed-engineer-30hr", "agentic-ai-developer-60hr"], "color": "#0EA5E9" },
+    { "rank": 3, "title": "AI Solutions / Agent Architect", "badge": "💎 Highest ceiling", "pay": "₹30–60+ LPA (indicative)", "why": "Companies have demos but no architecture. Architects who design secure, cost-aware agent systems lead AI platforms.", "skills": ["Reference architectures", "Security", "Cost", "Governance"], "courses": ["ai-solutions-architect-40hr", "agentic-ai-developer-60hr"], "color": "#10B981" },
+    { "rank": 4, "title": "AI Consultant", "badge": "💼 ~₹27L avg (upGrad)", "pay": "~₹27 LPA average (indicative)", "why": "Business leaders need trusted guides to pick use cases, vendors and roadmaps.", "skills": ["Use-case ROI", "Strategy", "Change management"], "courses": ["ai-product-leadership-20hr", "forward-deployed-engineer-30hr"], "color": "#F43F5E" },
+    { "rank": 5, "title": "AI Product Manager", "badge": "📈 ~₹25L avg (upGrad)", "pay": "~₹25 LPA average (indicative)", "why": "AI products need PMs who write evals as acceptance criteria and understand model trade-offs.", "skills": ["AI PRDs", "Evals", "Pricing", "Roadmaps"], "courses": ["ai-product-leadership-20hr"], "color": "#8B5CF6" },
+    { "rank": 6, "title": "MLOps / LLMOps Engineer", "badge": "⚙️ Production backbone", "pay": "₹10–35 LPA (indicative)", "why": "Every model in production needs versioning, monitoring, cost control and rollback.", "skills": ["MLflow", "Docker/K8s", "CI/CD", "Observability"], "courses": ["llmops-mlops-engineer-40hr"], "color": "#F59E0B" },
+    { "rank": 7, "title": "ML Engineer / Data Scientist", "badge": "🧠 The foundation", "pay": "₹6–30 LPA (indicative)", "why": "Classical ML and DL still power most production AI, and they are the gateway into every other AI role.", "skills": ["scikit-learn", "PyTorch", "Statistics", "Deployment"], "courses": ["ai-ml-dl-mastery-40hr"], "color": "#FF6B6B" },
+    { "rank": 8, "title": "AI Trainer / AI Faculty", "badge": "🎓 Multiplier role", "pay": "Varies by institution and engagement", "why": "India needs lakhs of AI-skilled people, and trainers who build are the bottleneck.", "skills": ["Reverse-engineering pedagogy", "Labs", "Rubrics"], "courses": ["ai-trainer-faculty-fdp-30hr"], "color": "#EC4899" },
+    { "rank": 9, "title": "AI-Augmented Professional", "badge": "⚡ Any background", "pay": "Productivity premium in any role", "why": "Non-coders who can brief an AI team out-perform peers in every function.", "skills": ["Prompting", "No-code agents", "Automation"], "courses": ["ai-employee-intensive-16hr"], "color": "#22C55E" }
+  ],
+  "quiz": [
+    { "q": "What's your current background?", "options": [
+      { "label": "Student / fresher", "tags": ["aiml", "agentic"] },
+      { "label": "Software developer", "tags": ["agentic", "fde"] },
+      { "label": "Senior engineer / architect", "tags": ["architect", "fde"] },
+      { "label": "Manager / founder / non-coder", "tags": ["leader", "employee"] },
+      { "label": "Faculty / trainer", "tags": ["trainer"] }
+    ]},
+    { "q": "What excites you most?", "options": [
+      { "label": "Building models from data", "tags": ["aiml", "ops"] },
+      { "label": "Building AI agents that do work", "tags": ["agentic"] },
+      { "label": "Solving real client problems on-site", "tags": ["fde"] },
+      { "label": "Designing big systems", "tags": ["architect"] },
+      { "label": "Leading strategy and teams", "tags": ["leader"] }
+    ]},
+    { "q": "How much do you code today?", "options": [
+      { "label": "Daily, in Python", "tags": ["agentic", "architect", "fde"] },
+      { "label": "A bit, learning", "tags": ["aiml"] },
+      { "label": "Infra / DevOps mostly", "tags": ["ops"] },
+      { "label": "Not at all", "tags": ["employee", "leader"] }
+    ]},
+    { "q": "Your 12-month goal?", "options": [
+      { "label": "Land my first AI job", "tags": ["aiml", "agentic"] },
+      { "label": "Switch to a top-paying AI role", "tags": ["agentic", "fde", "architect"] },
+      { "label": "Lead AI in my company", "tags": ["leader", "architect"] },
+      { "label": "Teach AI brilliantly", "tags": ["trainer"] },
+      { "label": "Be 5× more productive", "tags": ["employee"] }
+    ]}
+  ],
+  "tagToCourse": {
+    "aiml": "ai-ml-dl-mastery-40hr",
+    "agentic": "agentic-ai-developer-60hr",
+    "fde": "forward-deployed-engineer-30hr",
+    "architect": "ai-solutions-architect-40hr",
+    "ops": "llmops-mlops-engineer-40hr",
+    "leader": "ai-product-leadership-20hr",
+    "trainer": "ai-trainer-faculty-fdp-30hr",
+    "employee": "ai-employee-intensive-16hr"
+  },
+  "tagToRole": {
+    "aiml": "ML Engineer / Data Scientist",
+    "agentic": "Agentic AI Engineer",
+    "fde": "Forward Deployed Engineer",
+    "architect": "AI Solutions / Agent Architect",
+    "ops": "MLOps / LLMOps Engineer",
+    "leader": "AI Product Manager / AI Consultant",
+    "trainer": "AI Trainer / AI Faculty",
+    "employee": "AI-Augmented Professional"
+  }
+}
