@@ -216,7 +216,7 @@ def cover(c, course):
     c.drawString(66 * mm, cy + 6 * mm, f"WhatsApp {profile['whatsappDisplay']}  ·  {profile['email']}")
     c.setFillColor(white)
     c.setFont("Bold", 8.5)
-    c.drawCentredString(W / 2, 10 * mm, "www.oneyoto.in  ·  Don't learn AI. Reverse-engineer it.")
+    c.drawCentredString(W / 2, 10 * mm, "oneyoto.vercel.app  ·  Don't learn AI. Reverse-engineer it.")
 
 
 def module_card(m, idx, total, c1, c2):
@@ -313,7 +313,7 @@ def trainer_and_cta(story, c1, c2):
         "<font size=15><b>Ready to reverse-engineer your AI career?</b></font><br/><br/>"
         "Book a free 30-minute AI Career Clarity Call, or bring this program to your team or campus.<br/><br/>"
         f"<b>WhatsApp:</b> {profile['whatsappDisplay']}  (wa.me/{profile['whatsapp']})<br/><b>Email:</b> {profile['email']}<br/><b>LinkedIn:</b> linkedin.com/in/writersrinivasan<br/>"
-        "<b>Web:</b> www.oneyoto.in<br/><br/><i>Corporate batches · Campus FDPs · Open cohorts · 1:1 mentoring</i>",
+        "<b>Web:</b> oneyoto.vercel.app<br/><br/><i>Corporate batches · Campus FDPs · Open cohorts · 1:1 mentoring</i>",
         ParagraphStyle("cta", fontName="Body", fontSize=10, leading=14, textColor=white))]], colWidths=[W - 28 * mm])
     cta.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), HexColor(c1)), ("LEFTPADDING", (0, 0), (-1, -1), 14),
                              ("TOPPADDING", (0, 0), (-1, -1), 14), ("BOTTOMPADDING", (0, 0), (-1, -1), 14),
@@ -439,7 +439,7 @@ def build_catalog():
         mods = " · ".join(f"M{m['no']} {clean(m['title'])}" for m in c["modules"])
         story.append(KeepTogether([head, Paragraph(f"<i>{clean(c['tagline'])}</i>", S["body"]),
                                    Paragraph(mods, S["small"]),
-                                   Paragraph(f"<b>Download the full TOC:</b> www.oneyoto.in → Courses → {clean(c['title'])}", S["small"]),
+                                   Paragraph(f"<b>Download the full TOC:</b> oneyoto.vercel.app → Courses → {clean(c['title'])}", S["small"]),
                                    Spacer(1, 8)]))
     trainer_and_cta(story, *colors)
     for el in story:

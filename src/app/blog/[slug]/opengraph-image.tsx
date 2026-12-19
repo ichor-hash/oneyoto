@@ -3,7 +3,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { aiArtDataUrl } from "@/lib/ai-art";
 import { dayNumber, fmtDate, postBySlug, posts } from "@/lib/blog";
-import { profile } from "@/lib/site";
+import { SITE_URL, profile } from "@/lib/site";
 
 // Social/Google share image for each journal entry: AI network background (unique per post),
 // One Yoto logo, Srinivasan's photo, the title and the date. Built at deploy time.
@@ -43,7 +43,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           <div style={{ display: "flex", fontSize, fontWeight: 800, lineHeight: 1.1, color: "#fff", letterSpacing: -1 }}>{p.title}</div>
           <div style={{ display: "flex", alignItems: "center", gap: 14, color: "#fff" }}>
             <div style={{ display: "flex", height: 6, width: 120, borderRadius: 3, background: "linear-gradient(90deg, #7C3AED, #EC4899, #F59E0B)" }} />
-            <div style={{ fontSize: 22, fontWeight: 700 }}>oneyoto.in · Learn AI by reverse-engineering it</div>
+            <div style={{ fontSize: 22, fontWeight: 700 }}>{`${SITE_URL.replace(/^https?:\/\/(www\.)?/, "")} · Learn AI by reverse-engineering it`}</div>
           </div>
         </div>
         <div style={{ position: "absolute", right: 70, top: 145, display: "flex", padding: 8, borderRadius: 999, background: "linear-gradient(135deg, #7C3AED, #EC4899, #F59E0B)" }}>

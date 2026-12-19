@@ -22,7 +22,7 @@ export default function ThankYou() {
   const [course, setCourse] = useState("catalog");
   const [count, setCount] = useState(0);
   const [copied, setCopied] = useState(false);
-  const [origin, setOrigin] = useState("https://www.oneyoto.in");
+  const [origin, setOrigin] = useState("https://oneyoto.vercel.app");
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);

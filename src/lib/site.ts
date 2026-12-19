@@ -37,7 +37,7 @@ export type Course = {
 export const courses = coursesJson as Course[];
 export const courseBySlug = (slug: string) => courses.find((c) => c.slug === slug);
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.oneyoto.in";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://oneyoto.vercel.app";
 export const EMAIL = profile.email;
 export const LINKEDIN = profile.linkedin;
 export const mailto = (subject: string, body = "") =>
